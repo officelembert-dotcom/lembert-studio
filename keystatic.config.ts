@@ -20,7 +20,7 @@ export default config({
       'Deutsch — Seiten': ['homePageDe', 'gamesPageDe', 'aboutPageDe', 'workPageDe', 'contactPageDe'],
       'Deutsch — Inhalte': ['writingsDe', 'voicesDe', 'workDetailPagesDe', 'libraryDe'],
       'Notes (one stream, EN + DE)': ['notes'],
-      'Unlisted pages': ['creationPage', 'apePage'],
+      'Unlisted pages': ['practitionerGamePage', 'apePage'],
     },
   },
 
@@ -384,124 +384,62 @@ export default config({
 
   singletons: {
 
-    creationPage: singleton({
-      label: 'A Year of Creation',
-      path: 'content/creation',
+    practitionerGamePage: singleton({
+      label: 'The Practitioner Game (unlisted)',
+      path: 'content/practitioner-game',
       format: { data: 'json' },
       schema: {
-        label: fields.text({
-          label: 'Small label above the title',
-        }),
-        title: fields.text({
-          label: 'Page title',
-          validation: { isRequired: true },
-        }),
-        pairs: fields.array(
-          fields.text({ label: 'Pair' }),
-          {
-            label: 'The list under the title',
-            description: 'One per line, e.g. "Results and peace"',
-            itemLabel: (props) => props.value,
-          }
+        label: fields.text({ label: 'Label above title' }),
+        title: fields.text({ label: 'Title', validation: { isRequired: true } }),
+        standfirst: fields.text({ label: 'Standfirst (italic)', multiline: true }),
+        opening: fields.array(fields.text({ label: 'Paragraph', multiline: true }),
+          { label: 'Opening paragraphs', itemLabel: (props) => props.value.slice(0, 60) + '…' }),
+        storyLabel: fields.text({ label: 'Story section label' }),
+        story: fields.array(fields.text({ label: 'Paragraph', multiline: true }),
+          { label: 'Why I run this', itemLabel: (props) => props.value.slice(0, 60) + '…' }),
+        gamesLabel: fields.text({ label: 'Games section label' }),
+        games: fields.array(
+          fields.object({
+            title: fields.text({ label: 'Game name' }),
+            body: fields.text({ label: 'Description', multiline: true }),
+          }),
+          { label: 'The games I play', itemLabel: (props) => props.fields.title.value }
         ),
-        opening: fields.array(
-          fields.text({ label: 'Paragraph', multiline: true }),
-          {
-            label: 'Opening paragraphs',
-            itemLabel: (props) => props.value.slice(0, 60) + '…',
-          }
-        ),
-        questions: fields.array(
-          fields.text({ label: 'Question', multiline: true }),
-          {
-            label: 'Questions',
-            description: 'Shown in italics beside the amber rule',
-            itemLabel: (props) => props.value.slice(0, 60) + '…',
-          }
-        ),
-        callToQuestion: fields.text({
-          label: 'The big question',
-          description: 'The large line that closes the first half of the page',
-          multiline: true,
-        }),
-        qualificationsLabel: fields.text({ label: 'Qualifications heading' }),
-        qualifications: fields.array(
-          fields.text({ label: 'Paragraph', multiline: true }),
-          {
-            label: 'Qualifications',
-            itemLabel: (props) => props.value.slice(0, 60) + '…',
-          }
-        ),
-        notForLabel: fields.text({ label: '"Not for you" heading' }),
-        notFor: fields.array(
-          fields.text({ label: 'Line' }),
-          {
-            label: 'This is not for you if',
-            description: 'Each line continues the heading, so start lowercase',
-            itemLabel: (props) => props.value.slice(0, 60) + '…',
-          }
-        ),
-        logisticsLabel: fields.text({ label: 'Logistics heading' }),
-        logistics: fields.array(
-          fields.text({ label: 'Line' }),
-          {
-            label: 'Logistics',
-            description: 'Length, meeting rhythm, sessions, investment',
-            itemLabel: (props) => props.value,
-          }
-        ),
-        promiseLabel: fields.text({ label: 'Promise heading' }),
-        promise: fields.text({
-          label: 'The promise',
-          description: 'Shown beside an amber rule under the logistics',
-          multiline: true,
-        }),
-        voicesLabel: fields.text({ label: 'Testimonials heading' }),
+        gamesNote: fields.text({ label: 'Note under the games', multiline: true }),
+        whatThisIsLabel: fields.text({ label: 'What this is — label' }),
+        whatThisIs: fields.array(fields.text({ label: 'Item', multiline: true }),
+          { label: 'What this is', itemLabel: (props) => props.value.slice(0, 60) + '…' }),
+        qualificationsLabel: fields.text({ label: 'Qualifications label' }),
+        qualifications: fields.array(fields.text({ label: 'Paragraph', multiline: true }),
+          { label: 'This is for you if', itemLabel: (props) => props.value.slice(0, 60) + '…' }),
+        notForLabel: fields.text({ label: 'Not for you label' }),
+        notFor: fields.array(fields.text({ label: 'Item' }),
+          { label: 'This is not for you if', itemLabel: (props) => props.value }),
+        logisticsLabel: fields.text({ label: 'Logistics label' }),
+        logistics: fields.array(fields.text({ label: 'Item' }),
+          { label: 'Logistics', itemLabel: (props) => props.value }),
+        investmentLabel: fields.text({ label: 'Investment label' }),
+        investment: fields.array(fields.text({ label: 'Line' }),
+          { label: 'Investment lines', description: 'Leave empty and the whole investment block disappears from the page', itemLabel: (props) => props.value }),
+        voicesLabel: fields.text({ label: 'Voices label' }),
         voices: fields.array(
           fields.object({
             quote: fields.text({ label: 'Quote', multiline: true }),
             name: fields.text({ label: 'Name' }),
-            title: fields.text({
-              label: 'Role & company',
-              description: 'Leave empty to show the name on its own',
-            }),
+            title: fields.text({ label: 'Role', validation: { isRequired: false } }),
           }),
-          {
-            label: 'Testimonials',
-            itemLabel: (props) => props.fields.name.value,
-          }
+          { label: 'What practitioners have said', itemLabel: (props) => props.fields.name.value }
         ),
-        links: fields.array(
-          fields.object({
-            label: fields.text({ label: 'Link text' }),
-            href: fields.text({ label: 'Path', description: 'e.g. /voices or /about' }),
-          }),
-          {
-            label: 'Links',
-            description: 'Shown under the testimonials',
-            itemLabel: (props) => props.fields.label.value,
-          }
-        ),
-        closing: fields.text({
-          label: 'Closing line',
-          multiline: true,
-        }),
+        closing: fields.text({ label: 'Closing line', multiline: true }),
         details: fields.array(
           fields.object({
             label: fields.text({ label: 'Label' }),
             value: fields.text({ label: 'Value' }),
           }),
-          {
-            label: 'Details grid',
-            description: 'Program start, places, application deadline',
-            itemLabel: (props) => props.fields.label.value + ': ' + props.fields.value.value,
-          }
+          { label: 'Detail grid', itemLabel: (props) => props.fields.label.value }
         ),
         ctaButton: fields.text({ label: 'Button text' }),
-        email: fields.text({
-          label: 'Email address',
-          description: 'Where the button writes to',
-        }),
+        email: fields.text({ label: 'Contact email' }),
       },
     }),
 

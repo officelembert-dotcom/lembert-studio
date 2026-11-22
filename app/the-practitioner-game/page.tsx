@@ -1,55 +1,59 @@
 import fs from 'fs'
 import path from 'path'
 
-interface CreationContent {
+interface PractitionerContent {
   label: string
   title: string
-  pairs: string[]
+  standfirst: string
   opening: string[]
-  questions: string[]
-  callToQuestion: string
+  storyLabel: string
+  story: string[]
+  gamesLabel: string
+  games: { title: string; body: string }[]
+  gamesNote: string
+  whatThisIsLabel: string
+  whatThisIs: string[]
   qualificationsLabel: string
   qualifications: string[]
   notForLabel: string
   notFor: string[]
   logisticsLabel: string
   logistics: string[]
-  promiseLabel: string
-  promise: string
+  investmentLabel: string
+  investment: string[]
   voicesLabel: string
   voices: { quote: string; name: string; title: string }[]
-  links: { label: string; href: string }[]
   closing: string
   details: { label: string; value: string }[]
   ctaButton: string
   email: string
 }
 
-const content: CreationContent = JSON.parse(
-  fs.readFileSync(path.join(process.cwd(), 'content', 'creation.json'), 'utf-8')
+const content: PractitionerContent = JSON.parse(
+  fs.readFileSync(path.join(process.cwd(), 'content', 'practitioner-game.json'), 'utf-8')
 )
 
 export const metadata = {
-  title: 'A Year of Creation — Lembert Studio Program 2027',
+  title: 'The Practitioner Game',
   description:
-    'Ten months creating what you actually want, and letting go of what is no longer needed, with a group of business owners playing full out. Max 10 spots. Starts February 2027.',
+    'Six months with a handful of practitioners committed to mastering their own business game. A dojo for advanced client creation. Starts end of February 2027.',
   robots: { index: false, follow: false },
   openGraph: {
-    title: 'A Year of Creation',
-    description: 'Results and peace. Wealth and presence. Max 8 places, 2027.',
+    title: 'The Practitioner Game',
+    description: 'For practitioners who intend to thrive through what is coming, not survive it.',
   },
 }
 
 const CTA_HREF =
   `mailto:${content.email}` +
-  '?subject=' + encodeURIComponent('A Year of Creation — let us talk') +
+  '?subject=' + encodeURIComponent('The Practitioner Game — let us talk') +
   '&body=' + encodeURIComponent(
-    'Hi Moritz,\n\nSomething in this resonates.\n\nMy name is: \nMy business is: \nWhat I want to create next year: \n'
+    'Hi Moritz,\n\nI would like to talk about The Practitioner Game.\n\nMy name is: \nMy practice is: \nWhere I am now: \nWhat I want to create in the next six months: \n'
   )
 
 const border = '1px solid rgba(227,217,189,0.12)'
 
-export default function CreationPage() {
+export default function PractitionerGame() {
   return (
     <div className="page-enter mx-auto max-w-page px-6 md:px-10">
       <div style={{ height: '7rem' }} />
@@ -63,9 +67,9 @@ export default function CreationPage() {
       </p>
 
       <h1
-        className="font-fraunces font-normal text-birch mb-14"
+        className="font-fraunces font-normal text-birch"
         style={{
-          fontSize: 'clamp(2.25rem, 5.5vw, 3.75rem)',
+          fontSize: 'clamp(2.25rem, 5.5vw, 3.5rem)',
           lineHeight: 1.08,
           letterSpacing: '-0.025em',
           maxWidth: '720px',
@@ -74,67 +78,132 @@ export default function CreationPage() {
         {content.title}
       </h1>
 
-      {/* ── Both, fully ───────────────────────────────────────── */}
-      <ul className="list-none m-0 p-0 mb-16" role="list" style={{ maxWidth: '520px' }}>
-        {content.pairs.map((item, i) => (
-          <li
-            key={item}
-            style={{
-              borderTop: i === 0 ? border : undefined,
-              borderBottom: border,
-              paddingTop: '1.05rem',
-              paddingBottom: '1.05rem',
-            }}
-          >
-            <span
-              className="font-fraunces font-normal text-birch"
-              style={{ fontSize: 'clamp(1.25rem, 3vw, 1.5rem)', lineHeight: 1.3 }}
-            >
-              {item}
-            </span>
-          </li>
-        ))}
-      </ul>
+      <p
+        className="font-fraunces italic text-birch mt-6"
+        style={{ fontSize: '1.25rem', lineHeight: 1.6, opacity: 0.6, maxWidth: '560px' }}
+      >
+        {content.standfirst}
+      </p>
+
+      <div style={{ height: '4rem' }} />
+      <div style={{ borderTop: border, maxWidth: '720px' }} />
 
       {/* ── Opening ───────────────────────────────────────────── */}
-      <div className="space-y-6 mb-14" style={{ maxWidth: '620px' }}>
+      <div className="space-y-7" style={{ maxWidth: '620px', paddingTop: '4rem' }}>
         {content.opening.map((p, i) => (
           <p
             key={i}
             className="font-fraunces font-normal text-birch"
-            style={{ fontSize: '1.0625rem', lineHeight: 1.8, opacity: 0.85 }}
+            style={{ fontSize: '1.125rem', lineHeight: 1.85, opacity: 0.88 }}
           >
             {p}
           </p>
         ))}
       </div>
 
-      {/* ── Questions ─────────────────────────────────────────── */}
-      <div
-        className="space-y-6 mb-10"
-        style={{ maxWidth: '620px', borderLeft: '2px solid var(--amber)', paddingLeft: '1.75rem' }}
-      >
-        {content.questions.map((q, i) => (
-          <p
-            key={i}
-            className="font-fraunces italic text-birch"
-            style={{ fontSize: '1.125rem', lineHeight: 1.75, opacity: 0.9 }}
-          >
-            {q}
-          </p>
-        ))}
-      </div>
+      {/* ── Why I run this ────────────────────────────────────── */}
+      <section style={{ paddingTop: '5rem', maxWidth: '620px' }}>
+        <p
+          className="font-inter font-medium uppercase tracking-label mb-8"
+          style={{ fontSize: '11px', opacity: 0.55 }}
+        >
+          {content.storyLabel}
+        </p>
+        <div
+          className="space-y-6"
+          style={{ borderLeft: '2px solid var(--amber)', paddingLeft: '1.75rem' }}
+        >
+          {content.story.map((p, i) => (
+            <p
+              key={i}
+              className="font-fraunces font-normal text-birch"
+              style={{ fontSize: '1.0625rem', lineHeight: 1.85, opacity: 0.9 }}
+            >
+              {p}
+            </p>
+          ))}
+        </div>
+      </section>
 
-      <p
-        className="font-fraunces font-normal text-birch mb-16"
-        style={{ fontSize: 'clamp(1.375rem, 3vw, 1.625rem)', lineHeight: 1.4, maxWidth: '620px' }}
-      >
-        {content.callToQuestion}
-      </p>
+      {/* ── The games I play ──────────────────────────────────── */}
+      <section style={{ paddingTop: '5rem', maxWidth: '620px' }}>
+        <p
+          className="font-inter font-medium uppercase tracking-label mb-8"
+          style={{ fontSize: '11px', opacity: 0.55 }}
+        >
+          {content.gamesLabel}
+        </p>
+        <ul className="list-none m-0 p-0" role="list">
+          {content.games.map((g, i) => (
+            <li
+              key={g.title}
+              style={{
+                borderTop: i === 0 ? border : undefined,
+                borderBottom: border,
+                paddingTop: '1.75rem',
+                paddingBottom: '1.75rem',
+              }}
+            >
+              <p
+                className="font-fraunces font-normal text-birch mb-3"
+                style={{ fontSize: 'clamp(1.25rem, 3vw, 1.5rem)', lineHeight: 1.3 }}
+              >
+                {g.title}
+              </p>
+              <p
+                className="font-fraunces font-normal text-birch"
+                style={{ fontSize: '1.0625rem', lineHeight: 1.75, opacity: 0.6 }}
+              >
+                {g.body}
+              </p>
+            </li>
+          ))}
+        </ul>
+        <p
+          className="font-fraunces font-normal text-birch mt-8"
+          style={{ fontSize: '1.0625rem', lineHeight: 1.8, opacity: 0.75 }}
+        >
+          {content.gamesNote}
+        </p>
+      </section>
 
+      {/* ── What this is ──────────────────────────────────────── */}
+      <section style={{ paddingTop: '5rem', maxWidth: '620px' }}>
+        <p
+          className="font-inter font-medium uppercase tracking-label mb-8"
+          style={{ fontSize: '11px', opacity: 0.55 }}
+        >
+          {content.whatThisIsLabel}
+        </p>
+        <ul className="list-none m-0 p-0 space-y-4" role="list">
+          {content.whatThisIs.map((item) => (
+            <li key={item} className="flex items-start gap-4">
+              <span
+                className="shrink-0"
+                style={{
+                  width: '5px',
+                  height: '5px',
+                  marginTop: '0.75rem',
+                  backgroundColor: 'var(--amber)',
+                  borderRadius: '50%',
+                }}
+                aria-hidden="true"
+              />
+              <span
+                className="font-fraunces font-normal text-birch"
+                style={{ fontSize: '1.0625rem', lineHeight: 1.75, opacity: 0.85 }}
+              >
+                {item}
+              </span>
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      <div style={{ height: '5rem' }} />
       <div style={{ borderTop: border, maxWidth: '720px' }} />
 
-      {/* ── Qualifications ────────────────────────────────────── */}
+      {/* ── This is for you if ────────────────────────────────── */}
       <section style={{ paddingTop: '4rem', paddingBottom: '4rem', maxWidth: '620px' }}>
         <p
           className="font-inter font-medium uppercase tracking-label mb-8"
@@ -188,7 +257,7 @@ export default function CreationPage() {
 
       <div style={{ borderTop: border, maxWidth: '720px' }} />
 
-      {/* ── Logistics + promise ───────────────────────────────── */}
+      {/* ── Logistics + investment ────────────────────────────── */}
       <section style={{ paddingTop: '4rem', paddingBottom: '4rem', maxWidth: '620px' }}>
         <p
           className="font-inter font-medium uppercase tracking-label mb-8"
@@ -218,23 +287,36 @@ export default function CreationPage() {
           ))}
         </ul>
 
-        <div
-          className="mt-10"
-          style={{ borderLeft: '2px solid var(--amber)', paddingLeft: '1.75rem' }}
-        >
-          <p
-            className="font-inter font-medium uppercase tracking-label mb-3"
-            style={{ fontSize: '10px', opacity: 0.55 }}
-          >
-            {content.promiseLabel}
-          </p>
-          <p
-            className="font-fraunces font-normal text-birch"
-            style={{ fontSize: '1.0625rem', lineHeight: 1.8, opacity: 0.9 }}
-          >
-            {content.promise}
-          </p>
-        </div>
+        {content.investment.length > 0 && (
+          <div className="mt-10">
+            <p
+              className="font-inter font-medium uppercase tracking-label mb-5"
+              style={{ fontSize: '10px', opacity: 0.55 }}
+            >
+              {content.investmentLabel}
+            </p>
+            <ul className="list-none m-0 p-0" role="list" style={{ maxWidth: '520px' }}>
+              {content.investment.map((item, i) => (
+                <li
+                  key={item}
+                  style={{
+                    borderTop: i === 0 ? border : undefined,
+                    borderBottom: border,
+                    paddingTop: '0.9rem',
+                    paddingBottom: '0.9rem',
+                  }}
+                >
+                  <span
+                    className="font-fraunces font-normal text-birch"
+                    style={{ fontSize: '1.0625rem', lineHeight: 1.6, opacity: 0.85 }}
+                  >
+                    {item}
+                  </span>
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
       </section>
 
       <div style={{ borderTop: border, maxWidth: '720px' }} />
@@ -268,30 +350,6 @@ export default function CreationPage() {
             </figure>
           ))}
         </div>
-
-        <div className="flex flex-col sm:flex-row sm:gap-10 gap-4 mt-12">
-          {content.links.map((l) => (
-            <a
-              key={l.href}
-              href={l.href}
-              className="group flex items-center gap-3 no-underline"
-            >
-              <span
-                className="font-fraunces font-normal text-birch transition-all duration-300 group-hover:translate-x-1"
-                style={{ fontSize: '1rem', opacity: 0.85 }}
-              >
-                {l.label}
-              </span>
-              <span
-                className="font-inter text-birch transition-all duration-300 group-hover:translate-x-1"
-                style={{ fontSize: '13px', opacity: 0.45 }}
-                aria-hidden="true"
-              >
-                →
-              </span>
-            </a>
-          ))}
-        </div>
       </section>
 
       <div style={{ borderTop: border, maxWidth: '720px' }} />
@@ -300,11 +358,7 @@ export default function CreationPage() {
       <section style={{ paddingTop: '4.5rem', paddingBottom: '9rem' }}>
         <p
           className="font-fraunces font-normal text-birch mb-12"
-          style={{
-            fontSize: 'clamp(1.25rem, 3vw, 1.5rem)',
-            lineHeight: 1.55,
-            maxWidth: '560px',
-          }}
+          style={{ fontSize: 'clamp(1.25rem, 3vw, 1.5rem)', lineHeight: 1.55, maxWidth: '560px' }}
         >
           {content.closing}
         </p>
