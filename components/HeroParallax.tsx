@@ -34,7 +34,7 @@ export default function HeroParallax({
   return (
     <section
       className="relative w-full overflow-hidden"
-      style={{ height: '100vh' }}
+      style={{ height: '100vh', minHeight: '560px' }}
       aria-label="Hero"
     >
       {/* Image layer — slightly oversized so parallax doesn't reveal edges */}
