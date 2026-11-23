@@ -16,3 +16,6 @@ out/
 
 # Vercel
 .vercel
+
+# Output of scripts/diagnostic.test.ts
+.test-build/

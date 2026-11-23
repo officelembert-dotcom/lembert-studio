@@ -18,6 +18,14 @@ function withLocale(href: string, locale: Locale) {
   return href === '/' ? '/de' : `/de${href}`
 }
 
+const EN_ONLY_PREFIXES = [
+  '/ape',
+  '/impressum',
+  '/practitioner-growth-playbook',
+  '/program',
+  '/the-practitioner-game',
+]
+
 export default function Nav() {
   const pathname = usePathname()
   const locale: Locale = pathname.startsWith('/de') ? 'de' : 'en'
@@ -40,6 +48,14 @@ export default function Nav() {
     locale === 'en'
       ? `/de${pathname === '/' ? '' : pathname}`
       : pathname.replace(/^\/de/, '') || '/'
+
+  // Pages that exist in English only. Prefixing /de would 404, so the switch
+  // is hidden rather than pointed somewhere the reader did not ask for. Add a
+  // route here when it goes live without a German twin, and remove it once
+  // app/de/<route> exists.
+  const showLanguageSwitch =
+    locale === 'de' ||
+    !EN_ONLY_PREFIXES.some((p) => pathname === p || pathname.startsWith(p + '/'))
 
   return (
     <header
@@ -84,14 +100,16 @@ export default function Nav() {
           </nav>
 
           {/* Language switcher */}
-          <Link
-            href={otherPath}
-            className="font-inter font-medium text-[11px] tracking-nav uppercase text-birch transition-all duration-300 hover:-translate-y-px"
-            style={{ opacity: 0.4 }}
-            aria-label={`Switch to ${otherLocale === 'de' ? 'German' : 'English'}`}
-          >
-            {otherLocale.toUpperCase()}
-          </Link>
+          {showLanguageSwitch && (
+            <Link
+              href={otherPath}
+              className="font-inter font-medium text-[11px] tracking-nav uppercase text-birch transition-all duration-300 hover:-translate-y-px"
+              style={{ opacity: 0.4 }}
+              aria-label={`Switch to ${otherLocale === 'de' ? 'German' : 'English'}`}
+            >
+              {otherLocale.toUpperCase()}
+            </Link>
+          )}
         </div>
       </div>
     </header>

@@ -1,0 +1,423 @@
+{
+  "meta": {
+    "eyebrow": "Lembert Studio · Free interactive workbook",
+    "title": "The Practitioner Growth Playbook",
+    "promise": "Discover what is limiting your practice. Learn how to create more clients. Build your next breakthrough.",
+    "timeEstimate": "About 20 to 30 minutes. No account required.",
+    "programHref": "/the-practitioner-game",
+    "email": "moritz@lembertstudio.com"
+  },
+
+  "landing": {
+    "intro": [
+      "You might be excellent at what you do and still find yourself wondering where the next clients will come from.",
+      "This workbook helps you understand how you are creating clients today, investigate what might be holding your practice back, and design a practical experiment to change it.",
+      "Not another list of marketing tricks. A chance to look at your actual business, discover something useful, and take action."
+    ],
+    "startButton": "Start the free playbook",
+    "resumeButton": "Continue where you left off",
+
+    "takeawaysLabel": "What you will leave with",
+    "takeaways": [
+      "A clearer picture of how clients are created in your practice.",
+      "A diagnostic of the most plausible constraint in your client creation process.",
+      "New questions about how your business, clients and opportunities occur to you.",
+      "A practical 14-day experiment designed around your answers."
+    ],
+
+    "audienceLabel": "Who it is for",
+    "audience": [
+      "For coaches, consultants, facilitators, therapists and other independent practitioners who want to create clients more deliberately, build a thriving practice and expand the game they are playing.",
+      "You do not need to be at a particular revenue level to use it. Some questions will be most useful once you have already worked with clients."
+    ],
+
+    "approachLabel": "The approach",
+    "approach": [
+      "Every client relationship begins somewhere. Someone encounters your work, a conversation starts, trust develops, value becomes clear, and sometimes you decide to work together.",
+      "When a practice is not growing, the constraint can be at any of those points. Or it can be in the way the practitioner sees the situation and the actions that seem available to them.",
+      "The playbook helps you distinguish what you know, what you are assuming, and what you can test."
+    ],
+
+    "authorLabel": "About the author",
+    "author": [
+      "I am Moritz Lembert. I began my professional life as a dancer. Later I built a coaching practice past six figures, launched an institute, had to close it down with a major loss, and rebuilt from zero.",
+      "I work with founders and practitioners, and I am still playing the game of developing my own practice and relationships.",
+      "I wrote this because I know what it is like to spend hours working on a business while avoiding the actions that might actually create clients. I also know the difference that consistent, genuine conversations make."
+    ],
+
+    "closingTitle": "Find your next move.",
+    "closingText": "Start the free Practitioner Growth Playbook.",
+    "privacyNote": "Your answers stay in your browser until you choose to submit them. You can complete the playbook without subscribing to anything."
+  },
+
+  "steps": {
+    "welcome": {
+      "nav": "Welcome",
+      "heading": "A practice worth growing",
+      "body": [
+        "This is not a test of whether you are a good practitioner. It is a chance to look at how you are creating clients, where the process might be breaking down, and what you could do differently.",
+        "There are two kinds of questions in this playbook. Some ask for facts: how many conversations you initiated, what you charged, how many offers you made. Others ask for interpretations: how you see yourself, your clients, and what you believe is possible.",
+        "Do not confuse the two. Both matter, but they are not the same thing.",
+        "You will not need perfect numbers. Use your best records, and choose 'I do not know' when you genuinely do not know. The point is to learn, not to look good."
+      ],
+      "cta": "Begin"
+    },
+
+    "game": {
+      "nav": "The game",
+      "heading": "What game are you actually playing?",
+      "body": [
+        "A practice can become a game of survival. Get the next client, cover the bills, hope the referrals continue.",
+        "It can also become a game of mastery, contribution and expansion. Developing your craft, creating relationships with people you care about, and building a business that supports the life you want.",
+        "Neither label defines who you are. The question is what your actions are organised around right now."
+      ],
+      "storyLabel": "From my own practice",
+      "story": [
+        "I started out as a professional dancer. For years money was uncertain, and when I began coaching full time I had to learn something that was not part of my original training: how to create clients.",
+        "I grew my practice past six figures. Then I helped launch an institute. It did not unfold as I had hoped, and closing it came with significant financial loss. I had to rebuild from zero.",
+        "What I keep returning to is simple. A practice grows through people: the people we serve, the conversations we have, the relationships we build, and the promises we fulfil. The game we are playing shapes which of those actions we take.",
+        "I am still learning this myself."
+      ],
+      "exerciseLabel": "The game audit",
+      "teaching": "Your declarations matter. So do your actions. Where they diverge, there is something worth investigating."
+    },
+
+    "creation": {
+      "nav": "Client creation",
+      "heading": "Every client begins with a conversation",
+      "body": [
+        "People need to know you exist. They need some understanding of how you could help them. And they need enough trust to explore working with you.",
+        "That can begin through a personal message, a referral, a talk, an article, a video, an event, a former client, or a conversation with someone in your network.",
+        "The channel matters less than the underlying process. Someone encounters your work, a relationship develops, and a possibility becomes worth exploring."
+      ],
+      "pullQuote": "Can I trust you? Can you help me?",
+      "pullQuoteNote": "Two questions are almost always present for a potential client.",
+      "bodyAfter": [
+        "A conversation does not have to end in a sale to be worthwhile. Sometimes the best service is to discover that you are not the right person to help. But if you are never initiating conversations, you are leaving most of your business to chance."
+      ],
+      "distinctionLabel": "The core distinction",
+      "distinction": "Client creation is not promotion. It is the practice of creating and developing relevant conversations.",
+      "storyLabel": "Two practitioners",
+      "story": [
+        "I worked with a practitioner who had gone months without sales. They began publishing long videos consistently, and new clients followed. Another practitioner began sharing their offer through personal voice messages and created more sales in one month than in the previous year.",
+        "The lesson is not that everyone should publish daily videos or send voice messages. It is that consistent, relevant communication creates opportunities that waiting does not."
+      ],
+      "exerciseLabel": "Where did your clients come from?",
+      "exerciseHelp": "Up to five recent clients. Use no names or identifying details."
+    },
+
+    "reality": {
+      "nav": "Business reality",
+      "heading": "Before we diagnose anything, let us look at what is happening",
+      "body": [
+        "Many practitioners assume they need a better website, a clearer niche, a stronger pitch or another certification. Sometimes they do. But first, let us look at the actual activity and the actual results."
+      ],
+      "definitionsLabel": "Different stages, different evidence",
+      "definitions": "An outreach attempt is not a reply. A reply is not a meaningful conversation. A meaningful conversation is not an invitation. An invitation is not an offer. An offer is not a sale.",
+      "calcLabel": "What your numbers describe",
+      "calcCaveat": "These are descriptions of what already happened, not forecasts. The people at each stage are not the same people, so these are not cohort conversion rates."
+    },
+
+    "context": {
+      "nav": "Context",
+      "heading": "What changes when the context changes?",
+      "body": [
+        "Imagine a screwdriver in your kitchen drawer. It may not seem especially valuable. Now imagine needing that same screwdriver to repair a broken vehicle somewhere remote. The object has not changed. The context has.",
+        "Something similar happens in professional relationships. Your experience can be highly relevant to one person's situation and barely relevant to another's. How your work is understood, and how you understand yourself, changes what is possible in the conversation.",
+        "This does not mean you can talk your way into value you cannot deliver. It means real capability has to be connected to a real situation in which it matters.",
+        "The context you create begins with what you listen for, what you ask, what you share, and the way you relate to the person in front of you."
+      ],
+      "exerciseLabel": "Facts, assessments and assumptions",
+      "teachingLabel": "One distinction to hold",
+      "teaching": "'I sent a message and received no reply' is an observation. 'They think I am annoying' is an interpretation. Confusing the two can quietly govern your business."
+    },
+
+    "conversations": {
+      "nav": "Conversations",
+      "heading": "More conversations matter. So does what happens inside them",
+      "body": [
+        "If you are initiating conversations consistently but not creating clients, several things might be happening. You may be speaking with people who do not have a sufficiently important reason to act. You may not yet be discovering what matters to them. You may struggle to connect your experience to their situation. Or you may never make a clear invitation.",
+        "We will not assume which one it is. Let us look at the last few conversations."
+      ],
+      "exerciseLabel": "Your last three to five conversations",
+      "exerciseHelp": "One row per conversation, with potential clients. No names.",
+      "noteLabel": "Worth saying",
+      "note": "A conversation that ends without a sale can be an excellent conversation. We are looking at whether genuine opportunities are recognised and developed, not for pressure tactics."
+    },
+
+    "diagnostic": {
+      "nav": "Diagnostic",
+      "heading": "Where might your practice be constrained?",
+      "body": [
+        "A useful diagnosis begins with evidence. We look at your activity, then at the relevance of the people you are reaching, then at the quality of your conversations, your invitations, and your commercial model. We also look at whether an interpretation is constraining your action."
+      ],
+      "ratingsLabel": "Six self-ratings",
+      "ratingsHelp": "Optional, and useful. 1 means not at all, 5 means fully.",
+      "gatingLabel": "A few more questions",
+      "cta": "See my result"
+    },
+
+    "roadmap": {
+      "nav": "Your roadmap",
+      "heading": "Your next breakthrough may begin here",
+      "primaryLabel": "Primary area to investigate",
+      "whyLabel": "Why this result appeared",
+      "unknownsLabel": "What we cannot yet conclude",
+      "contradictionsLabel": "This may not be the whole picture",
+      "distinctionLabel": "A distinction to consider",
+      "secondaryLabel": "Secondary area worth watching",
+      "experimentLabel": "Your recommended 14-day experiment",
+      "saveLabel": "Save your roadmap",
+      "saveHelp": "Print or save as PDF. Nothing is sent anywhere unless you choose to share it.",
+      "printButton": "Print or save as PDF",
+      "exportButton": "Download my answers",
+      "cta": "Build my experiment"
+    },
+
+    "experiment": {
+      "nav": "14-day experiment",
+      "heading": "Knowing is useful. Practising changes what happens",
+      "body": [
+        "You do not need to rebuild your entire business. Choose one experiment that can give you new evidence in the next two weeks."
+      ],
+      "prefillNote": "Prefilled from your result. Change anything that does not fit your practice.",
+      "trackerLabel": "Daily tracker",
+      "trackerHelp": "Optional. Fourteen rows, stored in your browser, yours to keep.",
+      "closingLabel": "When the fortnight is over",
+      "closingQuestions": [
+        "What actually happened?",
+        "What did you learn?",
+        "What will you continue, change or stop?"
+      ],
+      "cta": "Continue"
+    },
+
+    "next": {
+      "nav": "The next game",
+      "heading": "What game will you play next?",
+      "body": [
+        "You have looked at how clients are created, examined your own business, and chosen something to practise. You can take it from here.",
+        "Have the conversations. Make the invitations. Be of service. Track what happens. Learn, adjust, repeat."
+      ],
+      "inviteLabel": "An invitation",
+      "invite": [
+        "If you want to develop this capability alongside a small group of practitioners, I would like to invite you into The Practitioner Game.",
+        "It is a six-month dojo for coaches and independent practitioners who want to build thriving practices, develop their commercial skills and expand what is possible in their work. We bring our actual businesses into the room, practise, experiment, challenge each other's thinking and learn together."
+      ],
+      "inviteCta": "Explore The Practitioner Game",
+      "secondaryCta": "Keep working with my roadmap",
+      "contactLabel": "Stay in touch",
+      "contactText": "If you would like to stay in touch, leave your email. I will occasionally share practical ideas and invitations for practitioners."
+    }
+  },
+
+  "consent": {
+    "version": "2026-11-consent-v1",
+    "heading": "Share your answers with me?",
+    "body": [
+      "Your answers are in your browser right now. Nothing has been sent to me.",
+      "If you share them, I see what you wrote so I can learn what practitioners are actually up against, and improve this playbook. I do not sell or pass your answers to anyone."
+    ],
+    "collectedLabel": "What would be sent",
+    "collected": [
+      "Your answers to the questions in this playbook, including the free text.",
+      "Your diagnostic result and the experiment you chose.",
+      "The date you submitted, and a random submission ID."
+    ],
+    "notCollectedLabel": "What would not be sent",
+    "notCollected": [
+      "Your name, unless you type it somewhere yourself.",
+      "Your IP address or your browser details.",
+      "Your email, unless you give it below."
+    ],
+    "shareLabel": "Share my answers with Lembert Studio",
+    "emailLabel": "Email address (optional)",
+    "emailHelp": "Only needed if you want me to be able to reply.",
+    "marketingLabel": "Send me occasional practical ideas and invitations for practitioners",
+    "marketingHelp": "Separate from sharing your answers. You can unsubscribe at any time.",
+    "deletionNote": "To have your submission deleted, write to moritz@lembertstudio.com with the submission ID shown after you submit.",
+    "submitButton": "Send my answers",
+    "skipButton": "No thanks, I will keep them to myself",
+    "successHeading": "Thank you.",
+    "successBody": "Your answers are with me. Keep your submission ID in case you ever want them deleted.",
+    "failureHeading": "That did not go through.",
+    "failureBody": "Your results are still here and nothing was lost. You can try again, or carry on without sharing."
+  },
+
+  "privacyPage": {
+    "label": "Lembert Studio",
+    "title": "The Practitioner Growth Playbook: your data",
+    "standfirst": "A short, specific notice about this one workbook. The full site privacy notice applies as well.",
+    "sections": [
+      {
+        "heading": "Nothing is sent unless you choose to send it",
+        "body": [
+          "While you work through the playbook, every answer is stored in your own browser, on your own device. It is not sent to me, and I cannot see it.",
+          "At the end you are asked whether you want to share your answers. If you say no, nothing leaves your browser. The result and the experiment are still yours to print or download."
+        ]
+      },
+      {
+        "heading": "What I receive if you do share",
+        "body": [
+          "Your answers to the playbook questions, including the free text you wrote. Your diagnostic result and chosen experiment. The date of submission and a random submission ID. Your email address, but only if you typed one in.",
+          "I do not receive your IP address or your browser details, and I do not record them."
+        ]
+      },
+      {
+        "heading": "Where it goes and who sees it",
+        "body": [
+          "Submitted answers are stored in a private spreadsheet that only I have access to. They are not sold, shared or passed to anyone else, and they are not sent to any advertising platform.",
+          "If you opt in separately to hear from me, your email address also goes to my newsletter provider. That is the only thing the newsletter provider receives."
+        ]
+      },
+      {
+        "heading": "Please leave other people out of it",
+        "body": [
+          "Some questions ask about your clients and your conversations. Please do not type anyone's name or contact details. The exercises are designed to work without them, and anything identifying someone else should stay with you."
+        ]
+      },
+      {
+        "heading": "Clearing and deleting",
+        "body": [
+          "You can clear everything in your browser at any time with the 'Clear my answers' control in the workbook. Because it is stored in one browser on one device, it will not appear on your other devices, and clearing your browser data removes it.",
+          "If you submitted your answers and want them deleted, write to moritz@lembertstudio.com with your submission ID and I will remove them."
+        ]
+      },
+      {
+        "heading": "Who to ask",
+        "body": [
+          "Lembert Studio GmbH, Switzerland. Write to moritz@lembertstudio.com with any question about your data, or to ask for a copy or a deletion."
+        ]
+      }
+    ]
+  },
+
+  "results": {
+    "activity": {
+      "key": "activity",
+      "shortName": "Too few relevant conversations",
+      "title": "Your practice may need more conversations.",
+      "explanation": "Your answers suggest that relatively few relevant conversations are being initiated or developed. Before changing your niche, your website or your offer, you may need more evidence from real conversations.",
+      "distinction": "'I need to be ready before I contact people' is an interpretation, not necessarily a fact. What becomes possible if a conversation is simply an opportunity to discover how you might serve?",
+      "experiment": {
+        "hypothesis": "My practice is constrained by how few relevant conversations I start, not by my offer or my positioning.",
+        "action": "Reserve a client creation block on each working day and begin with five thoughtful contacts, or a number that fits my model.",
+        "frequency": "daily",
+        "metric": "Attempts, replies, meaningful conversations and invitations, counted each day.",
+        "learning": "Two weeks of consistent contact that produces no replies at all would tell me the constraint is who I am reaching or what I am saying, not how often."
+      }
+    },
+    "buyer_fit": {
+      "key": "buyer_fit",
+      "shortName": "Not enough of the right people",
+      "title": "You may be creating conversations in the wrong rooms.",
+      "explanation": "You are taking action, but the people you are reaching may not have a sufficiently important reason to act, or the means to engage at your current fees.",
+      "distinction": "Access is not an identity. Which people and which communities have you assumed are unavailable to you?",
+      "experiment": {
+        "hypothesis": "My activity is adequate. The people I am reaching are the constraint.",
+        "action": "Define three observable characteristics of a relevant buyer, research 15 people or organisations against them, and start five thoughtful conversations with the better fits.",
+        "frequency": "3x",
+        "metric": "Reply rate and conversation quality from the better-fit group, compared with my usual list.",
+        "learning": "A better-fit list that replies no more often than my usual one would point back at my message or my channel rather than the audience."
+      }
+    },
+    "discovery": {
+      "key": "discovery",
+      "shortName": "Conversations are not revealing what matters",
+      "title": "Your next growth skill may be discovery.",
+      "explanation": "You are having conversations, but your answers suggest you may not yet be learning enough about the person's situation, the future they want, and their reasons for acting.",
+      "distinction": "What changes when you stop trying to explain what you do and become genuinely interested in the world of the person in front of you?",
+      "experiment": {
+        "hypothesis": "My conversations stall because I am not discovering enough about the person's actual situation.",
+        "action": "In five conversations, focus only on understanding the situation, what matters and what they have already tried. Write down what I learned before deciding whether to make any invitation.",
+        "frequency": "3x",
+        "metric": "What I can state about each person's situation afterwards, in their words rather than mine.",
+        "learning": "Rich notes about their situation alongside conversations that still go nowhere would suggest the constraint is further down, at relevance or at the invitation."
+      }
+    },
+    "value": {
+      "key": "value",
+      "shortName": "Your expertise is not yet landing as relevant",
+      "title": "Your work may need a clearer connection to the client's world.",
+      "explanation": "You may understand the person's situation well and still struggle to show how your actual experience applies to it.",
+      "distinction": "Value is not only in your method. It is in the difference your work makes in this particular person's situation.",
+      "experiment": {
+        "hypothesis": "People understand what I do and do not yet see what it would change for them.",
+        "action": "Interview three past clients about what actually changed through our work. Build two true, specific stories from that, and test how I tell them in relevant conversations.",
+        "frequency": "weekly",
+        "metric": "Whether people respond to the stories with their own situation, and how often a next step follows.",
+        "learning": "Specific stories that still land flat would suggest I am telling them to people whose situation they do not fit."
+      }
+    },
+    "invitation": {
+      "key": "invitation",
+      "shortName": "Conversations stop before a next step",
+      "title": "You may need to practise making invitations.",
+      "explanation": "You report useful conversations with relevant people, but few clear invitations or agreed next steps when a genuine fit exists.",
+      "distinction": "An invitation is not pressure. It is a clear proposal the other person can accept, decline or explore.",
+      "experiment": {
+        "hypothesis": "Good conversations are not turning into anything because I am not asking.",
+        "action": "In five appropriate conversations, practise making one honest, specific invitation. Track what happens, including the noes, the questions and the agreed next steps.",
+        "frequency": "3x",
+        "metric": "Invitations made, and what each person said in response.",
+        "learning": "Clear invitations that are consistently declined would move the question back to who I am talking to, or to what they understood my work to be worth."
+      }
+    },
+    "economics": {
+      "key": "economics",
+      "shortName": "Your commercial model may be limiting growth",
+      "title": "Your business model deserves a closer look.",
+      "explanation": "Your desired revenue may be hard to reach with your current fees, your delivery capacity or the structure of your engagements, even if you attract more clients.",
+      "distinction": "The value of your work and the commercial structure you deliver it through are related, but they are not the same thing.",
+      "experiment": {
+        "hypothesis": "More clients alone will not get me to the number I want. The structure has to change.",
+        "action": "Model three viable combinations of client volume, average engagement value and capacity. Take the most plausible one into real buyer conversations.",
+        "frequency": "weekly",
+        "metric": "What real buyers say about the restructured offer, not what the spreadsheet says.",
+        "learning": "Buyers engaging readily at the higher value would show the constraint was my pricing rather than my model."
+      }
+    },
+    "being": {
+      "key": "being",
+      "shortName": "An interpretation may be constraining action",
+      "title": "What you believe may be limiting what you try.",
+      "explanation": "You report knowing a useful action and repeatedly avoiding it, alongside an assumption about how you might be perceived. That is worth investigating.",
+      "distinction": "Notice the difference between 'they did not reply' and 'I am annoying'. One describes an event. The other is an interpretation, and it is the one that stops you.",
+      "experiment": {
+        "hypothesis": "The action I avoid is not risky. The interpretation I hold about it is what stops me.",
+        "action": "Write down the interpretation that shows up just before the action I avoid. Then take that action five times over two weeks and record what actually happens each time.",
+        "frequency": "3x",
+        "metric": "What actually happened, next to what I predicted would happen.",
+        "learning": "If what I feared keeps happening, the interpretation is worth taking seriously and the action is worth redesigning."
+      }
+    },
+    "insufficient_evidence": {
+      "key": "insufficient_evidence",
+      "shortName": "Not enough evidence yet",
+      "title": "Your first breakthrough may be measurement.",
+      "explanation": "There is not enough information here yet to point at a likely constraint. That is useful to know. A diagnosis without evidence would only be another story.",
+      "distinction": "Most practitioners do not know their own numbers. Not knowing is not a failing, but it does leave you guessing about your own business.",
+      "experiment": {
+        "hypothesis": "I do not yet know where my client creation process breaks down, because I am not measuring it.",
+        "action": "For seven days, record client creation time, outreach, replies, meaningful conversations, invitations and offers. Then come back to this diagnostic.",
+        "frequency": "daily",
+        "metric": "All six counts, every working day.",
+        "learning": "A week of real numbers will show whether the constraint is volume or what happens inside the conversations."
+      }
+    },
+    "mixed": {
+      "key": "mixed",
+      "shortName": "No single bottleneck stands out",
+      "title": "No single bottleneck stands out yet.",
+      "explanation": "Your answers point at several possible areas, or at a process that is working reasonably well. Rather than inventing certainty, choose one goal that matters and test a specific change.",
+      "distinction": "A practice with no obvious bottleneck is not a practice with nothing to work on. It is one where the next move is a choice rather than a repair.",
+      "experiment": {
+        "hypothesis": "There is one stage of my client creation I could deliberately improve, and I have not tested it.",
+        "action": "Pick one client creation stage I want to improve. Establish a baseline this week, then test one deliberate change over the following 14 days.",
+        "frequency": "3x",
+        "metric": "The one number that belongs to the stage I chose.",
+        "learning": "A baseline and a change that move nothing would tell me to look at a different stage."
+      }
+    }
+  }
+}

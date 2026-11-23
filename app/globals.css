@@ -114,3 +114,125 @@ button:focus-visible {
 .prose-note em {
   font-style: italic;
 }
+
+/* ─────────────────────────────────────────────────────────────────────────
+   Accessibility utilities
+   ───────────────────────────────────────────────────────────────────────── */
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}
+
+/* A radio or checkbox hidden with .sr-only still receives focus, so move the
+   ring to the visible label it sits inside. */
+.playbook-chip:focus-within,
+input:focus-visible + div label {
+  outline: 1px solid var(--amber);
+  outline-offset: 3px;
+}
+
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+  outline: 1px solid var(--amber);
+  outline-offset: 2px;
+}
+
+.playbook-field:focus {
+  border-color: rgba(227, 217, 189, 0.4);
+}
+
+.playbook-field::placeholder {
+  color: var(--birch);
+  opacity: 0.3;
+}
+
+.playbook-chip:hover,
+.playbook-quiet:hover {
+  opacity: 1 !important;
+}
+
+.playbook-primary:hover:not(:disabled) {
+  filter: brightness(1.08);
+}
+
+/* Hide the spinner on number inputs: the up/down arrows invite misreading a
+   count as a slider. */
+.playbook-field[type='number']::-webkit-outer-spin-button,
+.playbook-field[type='number']::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+.playbook-field[type='number'] {
+  -moz-appearance: textfield;
+  appearance: textfield;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .page-enter {
+    animation: none;
+    opacity: 1;
+  }
+}
+
+/* ─────────────────────────────────────────────────────────────────────────
+   Print: the roadmap has to survive being saved as a PDF
+   ───────────────────────────────────────────────────────────────────────── */
+
+@media print {
+  html,
+  body {
+    background: #fff !important;
+    color: #16161a !important;
+  }
+  nav,
+  footer,
+  .no-print {
+    display: none !important;
+  }
+  .print-only {
+    display: block !important;
+  }
+  .page-enter {
+    animation: none !important;
+  }
+  .playbook-print * {
+    color: #16161a !important;
+    opacity: 1 !important;
+  }
+  .playbook-print [style*='border'] {
+    border-color: #c9c4b4 !important;
+  }
+  .playbook-print a {
+    color: #16161a !important;
+    text-decoration: underline;
+  }
+  .playbook-print {
+    max-width: none !important;
+    padding: 0 !important;
+  }
+  .playbook-print section,
+  .playbook-print figure {
+    break-inside: avoid;
+  }
+}
+
+.print-only {
+  display: none;
+}
