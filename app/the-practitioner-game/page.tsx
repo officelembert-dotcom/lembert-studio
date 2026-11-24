@@ -36,7 +36,7 @@ const content: PractitionerContent = JSON.parse(
 export const metadata = {
   title: 'The Practitioner Game',
   description:
-    'Six months with a handful of practitioners committed to mastering their own business game. A dojo for advanced client creation. Starts end of February 2027.',
+    'Three months with a handful of practitioners committed to mastering their own business game. A dojo for advanced client creation. Starts end of February 2027.',
   robots: { index: false, follow: false },
   openGraph: {
     title: 'The Practitioner Game',
@@ -48,7 +48,7 @@ const CTA_HREF =
   `mailto:${content.email}` +
   '?subject=' + encodeURIComponent('The Practitioner Game — let us talk') +
   '&body=' + encodeURIComponent(
-    'Hi Moritz,\n\nI would like to talk about The Practitioner Game.\n\nMy name is: \nMy practice is: \nWhere I am now: \nWhat I want to create in the next six months: \n'
+    'Hi Moritz,\n\nI would like to talk about The Practitioner Game.\n\nMy name is: \nMy practice is: \nWhere I am now: \nWhat I want to create in the next three months: \n'
   )
 
 const border = '1px solid rgba(227,217,189,0.12)'

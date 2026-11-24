@@ -1,7 +1,7 @@
 {
   "label": "Lembert Studio · 2027",
   "title": "The Practitioner Game",
-  "standfirst": "Six months with a handful of practitioners who intend to thrive through what is coming, not survive it.",
+  "standfirst": "Three months with a handful of practitioners who intend to thrive through what is coming, not survive it.",
   "opening": [
     "The practitioner space is being rearranged. Some of that is AI. Some of it is that a lot of people entered this work in the last few years, and competence on its own is no longer enough to fill a practice.",
     "This is not a program for getting by. It is for practitioners who are committed to mastery, and who would rather build something that holds than wait and see how the next few years go."
@@ -47,12 +47,16 @@
   ],
   "logisticsLabel": "Logistics",
   "logistics": [
-    "Six months, starting end of February 2027",
+    "Three months, starting end of February 2027",
     "Monthly calls with the group",
     "A small group, by conversation only"
   ],
   "investmentLabel": "Investment",
-  "investment": [],
+  "investment": [
+    "CHF 400 a month for three months",
+    "CHF 999 paid upfront",
+    "Paying upfront saves you CHF 201."
+  ],
   "voicesLabel": "What practitioners have said",
   "voices": [
     {
@@ -84,7 +88,7 @@
   "closing": "If you are committed to mastering your own game, let's talk.",
   "details": [
     { "label": "Starts", "value": "End of February 2027" },
-    { "label": "Runs for", "value": "Six months" },
+    { "label": "Runs for", "value": "Three months" },
     { "label": "Group size", "value": "A handful" }
   ],
   "ctaButton": "Write to me",
