@@ -6,6 +6,8 @@ interface PractitionerContent {
   title: string
   standfirst: string
   opening: string[]
+  promiseLabel: string
+  promise: string[]
   storyLabel: string
   story: string[]
   gamesLabel: string
@@ -21,6 +23,10 @@ interface PractitionerContent {
   logistics: string[]
   investmentLabel: string
   investment: string[]
+  bonusesLabel: string
+  bonuses: string[]
+  guaranteeLabel: string
+  guarantee: string[]
   voicesLabel: string
   voices: { quote: string; name: string; title: string }[]
   closing: string
@@ -100,6 +106,36 @@ export default function PractitionerGame() {
           </p>
         ))}
       </div>
+
+      {/* ── The promise ───────────────────────────────────────── */}
+      {/* The heaviest part of the offer, so it sits high and is set
+          apart from the body copy rather than buried in a list. */}
+      <section style={{ paddingTop: '4.5rem', maxWidth: '620px' }}>
+        <p
+          className="font-inter font-medium uppercase tracking-label mb-7"
+          style={{ fontSize: '11px', opacity: 0.55 }}
+        >
+          {content.promiseLabel}
+        </p>
+        <div
+          className="space-y-5"
+          style={{ borderLeft: '2px solid var(--amber)', paddingLeft: '1.75rem' }}
+        >
+          {content.promise.map((p, i) => (
+            <p
+              key={i}
+              className="font-fraunces font-normal text-birch"
+              style={{
+                fontSize: i === 0 ? '1.5rem' : '1.0625rem',
+                lineHeight: i === 0 ? 1.45 : 1.75,
+                opacity: i === 0 ? 1 : 0.8,
+              }}
+            >
+              {p}
+            </p>
+          ))}
+        </div>
+      </section>
 
       {/* ── Why I run this ────────────────────────────────────── */}
       <section style={{ paddingTop: '5rem', maxWidth: '620px' }}>
@@ -317,6 +353,71 @@ export default function PractitionerGame() {
             </ul>
           </div>
         )}
+
+        {/* Hidden until the list is filled in, the same way investment
+            stayed hidden until the numbers were confirmed. */}
+        {content.bonuses.length > 0 && (
+          <div className="mt-10">
+            <p
+              className="font-inter font-medium uppercase tracking-label mb-5"
+              style={{ fontSize: '10px', opacity: 0.55 }}
+            >
+              {content.bonusesLabel}
+            </p>
+            <ul className="list-none m-0 p-0" role="list" style={{ maxWidth: '520px' }}>
+              {content.bonuses.map((item, i) => (
+                <li
+                  key={item}
+                  style={{
+                    borderTop: i === 0 ? border : undefined,
+                    borderBottom: border,
+                    paddingTop: '0.9rem',
+                    paddingBottom: '0.9rem',
+                  }}
+                >
+                  <span
+                    className="font-fraunces font-normal text-birch"
+                    style={{ fontSize: '1.0625rem', lineHeight: 1.6, opacity: 0.85 }}
+                  >
+                    {item}
+                  </span>
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
+      </section>
+
+      <div style={{ borderTop: border, maxWidth: '720px' }} />
+
+      {/* ── The guarantee ─────────────────────────────────────── */}
+      {/* Sits directly after the price: it answers the question the
+          price has just raised. */}
+      <section style={{ paddingTop: '4rem', paddingBottom: '4rem', maxWidth: '620px' }}>
+        <p
+          className="font-inter font-medium uppercase tracking-label mb-7"
+          style={{ fontSize: '11px', opacity: 0.55 }}
+        >
+          {content.guaranteeLabel}
+        </p>
+        <div
+          className="space-y-5"
+          style={{ borderLeft: '2px solid var(--amber)', paddingLeft: '1.75rem' }}
+        >
+          {content.guarantee.map((p, i) => (
+            <p
+              key={i}
+              className="font-fraunces font-normal text-birch"
+              style={{
+                fontSize: i === 0 ? '1.3125rem' : '1.0625rem',
+                lineHeight: i === 0 ? 1.5 : 1.75,
+                opacity: i === 0 ? 1 : 0.8,
+              }}
+            >
+              {p}
+            </p>
+          ))}
+        </div>
       </section>
 
       <div style={{ borderTop: border, maxWidth: '720px' }} />
