@@ -1,5 +1,6 @@
 import fs from 'fs'
 import path from 'path'
+import Link from 'next/link'
 
 interface PractitionerContent {
   label: string
@@ -29,6 +30,11 @@ interface PractitionerContent {
   guarantee: string[]
   voicesLabel: string
   voices: { quote: string; name: string; title: string }[]
+  workbookLabel: string
+  workbookTitle: string
+  workbookText: string
+  workbookCta: string
+  workbookHref: string
   closing: string
   details: { label: string; value: string }[]
   ctaButton: string
@@ -451,6 +457,45 @@ export default function PractitionerGame() {
             </figure>
           ))}
         </div>
+      </section>
+
+      <div style={{ borderTop: border, maxWidth: '720px' }} />
+
+      {/* ── The workbook ──────────────────────────────────────── */}
+      {/* The low-commitment way in. It sits before the closing ask so a
+          reader who is not ready to write to Moritz still has somewhere
+          to go other than away. */}
+      <section style={{ paddingTop: '4rem', paddingBottom: '4rem', maxWidth: '620px' }}>
+        <p
+          className="font-inter font-medium uppercase tracking-label mb-7"
+          style={{ fontSize: '11px', opacity: 0.55 }}
+        >
+          {content.workbookLabel}
+        </p>
+        <h2
+          className="font-fraunces font-normal text-birch mb-5"
+          style={{ fontSize: 'clamp(1.375rem, 3vw, 1.75rem)', lineHeight: 1.3 }}
+        >
+          {content.workbookTitle}
+        </h2>
+        <p
+          className="font-fraunces font-normal text-birch mb-8"
+          style={{ fontSize: '1.0625rem', lineHeight: 1.8, opacity: 0.8, maxWidth: '540px' }}
+        >
+          {content.workbookText}
+        </p>
+        <Link
+          href={content.workbookHref}
+          className="inline-block font-inter font-medium uppercase tracking-label transition-all duration-300 hover:-translate-y-px"
+          style={{
+            fontSize: '11px',
+            color: 'var(--amber)',
+            borderBottom: '1px solid var(--amber)',
+            paddingBottom: '0.35rem',
+          }}
+        >
+          {content.workbookCta}
+        </Link>
       </section>
 
       <div style={{ borderTop: border, maxWidth: '720px' }} />

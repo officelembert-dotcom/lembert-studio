@@ -104,6 +104,11 @@
       "title": "Consultant Psychiatrist (FRCPsych), Co-Founder Holistic Psychiatry Clinic"
     }
   ],
+  "workbookLabel": "Before we talk",
+  "workbookTitle": "The Practitioner Growth Playbook",
+  "workbookText": "A free interactive workbook. Twenty to thirty minutes, no account needed. It shows you what is actually limiting your practice, and gives you one experiment to run for fourteen days. Work through it and you arrive at a conversation with me already knowing your own numbers.",
+  "workbookCta": "Open the workbook",
+  "workbookHref": "/practitioner-growth-playbook",
   "closing": "If you are committed to mastering your own game, let's talk.",
   "details": [
     { "label": "Starts", "value": "End of February 2027" },
