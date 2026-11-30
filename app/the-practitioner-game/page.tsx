@@ -48,7 +48,7 @@ const content: PractitionerContent = JSON.parse(
 export const metadata = {
   title: 'The Practitioner Game',
   description:
-    'Three months with a handful of practitioners committed to mastering their own business game. A dojo for advanced client creation. Starts end of February 2027.',
+    'Three months with up to twelve coaches and practitioners. Six live group sessions, working on your actual offers, conversations and numbers. Starts end of February 2027.',
   robots: { index: false, follow: false },
   openGraph: {
     title: 'The Practitioner Game',
