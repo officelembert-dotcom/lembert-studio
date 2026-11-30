@@ -1234,6 +1234,20 @@ function ConsentPanel({
     }
     setEmailError(false)
     setState('sending')
+
+    // Fired before the submission and deliberately not awaited. The two are
+    // separate promises the reader made: one to join the list, one to share
+    // their answers. Chaining the subscribe to a successful Sheets write
+    // meant a storage outage silently cost a subscriber too.
+    if (marketing && trimmed) {
+      fetch('/api/subscribe', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ email: trimmed, language: 'en' }),
+        keepalive: true,
+      }).catch(() => {})
+    }
+
     try {
       const res = await fetch('/api/playbook-submit', {
         method: 'POST',
@@ -1253,14 +1267,6 @@ function ConsentPanel({
         onSubmitted(json.submissionId)
         setState('done')
         track('submission_success')
-        if (marketing && trimmed) {
-          fetch('/api/subscribe', {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({ email: trimmed, language: 'en' }),
-            keepalive: true,
-          }).catch(() => {})
-        }
       } else {
         setState('failed')
         track('submission_failure')
