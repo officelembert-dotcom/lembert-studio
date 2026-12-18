@@ -15,6 +15,13 @@ export interface Dimension {
   body: string
 }
 
+/** One of the two games, as summarised on the home page. */
+export interface GameCard {
+  title: string
+  body: string
+  href: string
+}
+
 export interface HomeData {
   headline: string
   subheadline: string
@@ -29,6 +36,9 @@ export interface HomeData {
   dimensions?: Dimension[]
   longGameLabel?: string
   longGame?: string
+  gamesLabel?: string
+  gamesIntro?: string
+  games?: GameCard[]
   practiceLabel?: string
   practiceIntro?: string
   humanNote?: string[]

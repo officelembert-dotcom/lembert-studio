@@ -29,7 +29,21 @@
     }
   ],
   "longGameLabel": "The long game",
-  "longGame": "Most coaching is sold in blocks of sessions and ends when they run out. I work with founders over years, sometimes decades. The value compounds. By the third year I know your business, your patterns and the people around you, and we get to the real question in ten minutes instead of an hour.",
+  "longGame": "Most coaching is sold in blocks of sessions and ends when they run out. I work with founders over years, and I am looking to play with them over decades. The value compounds. By the third year I know your business, your patterns and the people around you, and we get to the real question in ten minutes instead of an hour.",
+  "gamesLabel": "The two games I play",
+  "gamesIntro": "Two games, united by an interest in human development, mastery, meaningful work and living well.",
+  "games": [
+    {
+      "title": "The Founder's Game",
+      "body": "Develop yourself. Develop your people. Develop your business. I work with established founders and business owners as a thinking partner, coach and organisational development partner.",
+      "href": "/work"
+    },
+    {
+      "title": "The Practitioner's Game",
+      "body": "Master your craft. Build your practice. Live well. I work with coaches, consultants, therapists and other practitioners who love their craft and want to build a thriving business around it.",
+      "href": "/the-practitioner-game"
+    }
+  ],
   "practiceLabel": "How I work",
   "practiceIntro": "Depending on what you are up against, that means working with you on your own, with your leadership team, with the wider organisation, or on one specific strategic question. What stays constant is that we agree on the outcomes before we begin, and measure against them.",
   "practiceItems": [

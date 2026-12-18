@@ -523,6 +523,20 @@ export default config({
         ),
         longGameLabel: fields.text({ label: 'Long game section label', validation: { isRequired: false } }),
         longGame: fields.text({ label: 'The long game', multiline: true, validation: { isRequired: false } }),
+        gamesLabel: fields.text({ label: 'Two games section label', validation: { isRequired: false } }),
+        gamesIntro: fields.text({ label: 'Two games — intro', multiline: true, validation: { isRequired: false } }),
+        games: fields.array(
+          fields.object({
+            title: fields.text({ label: 'Title' }),
+            body: fields.text({ label: 'Body', multiline: true }),
+            href: fields.text({ label: 'Links to', description: 'A path on this site, e.g. /work' }),
+          }),
+          {
+            label: 'The two games',
+            description: 'Empty this and the whole section disappears from the homepage',
+            itemLabel: (props) => props.fields.title.value,
+          }
+        ),
         practiceLabel: fields.text({ label: 'Practice section label', validation: { isRequired: false } }),
         practiceIntro: fields.text({ label: 'Practice intro', multiline: true, validation: { isRequired: false } }),
         humanNote: fields.array(

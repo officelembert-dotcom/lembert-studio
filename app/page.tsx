@@ -136,6 +136,58 @@ export default function Home() {
           </section>
         )}
 
+        {/* ── The two games ─────────────────────────────────────── */}
+        {/* Sits after the long game and before the founder detail below,
+            so a practitioner meets their own game before the page turns
+            to partnership, deep days and retreats. */}
+        {page.games && page.games.length > 0 && (
+          <section aria-labelledby="games-label" style={{ paddingTop: '6rem' }}>
+            <p id="games-label" className="font-inter font-medium uppercase tracking-label mb-8" style={{ fontSize: '11px', opacity: 0.55 }}>
+              {page.gamesLabel ?? 'The two games I play'}
+            </p>
+
+            {page.gamesIntro && (
+              <p className="font-fraunces font-normal text-birch mb-10" style={{ fontSize: '1.0625rem', lineHeight: 1.8, opacity: 0.7, maxWidth: '620px' }}>
+                {page.gamesIntro}
+              </p>
+            )}
+
+            <ul className="list-none m-0 p-0" role="list" style={{ maxWidth: '620px' }}>
+              {page.games.map((game, i) => (
+                <li key={game.href} style={{ borderTop: i === 0 ? border : undefined, borderBottom: border }}>
+                  <Link
+                    href={game.href}
+                    className="group flex items-start justify-between gap-6 no-underline"
+                    style={{ paddingTop: '1.75rem', paddingBottom: '1.75rem' }}
+                  >
+                    <span className="min-w-0">
+                      <span
+                        className="block font-fraunces font-normal text-birch mb-3 transition-all duration-300 group-hover:translate-x-2"
+                        style={{ fontSize: 'clamp(1.25rem, 3vw, 1.5rem)', lineHeight: 1.3 }}
+                      >
+                        {game.title}
+                      </span>
+                      <span
+                        className="block font-fraunces font-normal text-birch"
+                        style={{ fontSize: '1.0625rem', lineHeight: 1.75, opacity: 0.6 }}
+                      >
+                        {game.body}
+                      </span>
+                    </span>
+                    <span
+                      className="font-inter text-birch shrink-0 transition-all duration-300 group-hover:opacity-100 group-hover:translate-x-1"
+                      style={{ fontSize: '1rem', opacity: 0.45 }}
+                      aria-hidden="true"
+                    >
+                      →
+                    </span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
+
         {/* ── How I work ────────────────────────────────────────── */}
         <section aria-labelledby="practice-label" style={{ paddingTop: '6rem' }}>
           <p id="practice-label" className="font-inter font-medium uppercase tracking-label mb-8" style={{ fontSize: '11px', opacity: 0.55 }}>
