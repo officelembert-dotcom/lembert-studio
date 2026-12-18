@@ -236,3 +236,9 @@ select:focus-visible {
 .print-only {
   display: none;
 }
+
+/* The main nav scrolls sideways on narrow screens. Hide its scrollbar:
+   the bar itself would sit under the links and read as a stray rule. */
+nav[aria-label='Main navigation'] ul::-webkit-scrollbar {
+  display: none;
+}

@@ -81,6 +81,19 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: 'monthly',
       priority: 0.9,
     },
+    // Game One. English only for now, so no /de twin.
+    {
+      url: `${base}/the-practitioner-game`,
+      lastModified: new Date(),
+      changeFrequency: 'monthly',
+      priority: 0.9,
+    },
+    {
+      url: `${base}/the-practitioner-game/the-thriving-practice`,
+      lastModified: new Date(),
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
     {
       url: `${base}/de/work`,
       lastModified: new Date(),

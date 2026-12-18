@@ -3,7 +3,8 @@ export type Locale = 'en' | 'de'
 export const dict = {
   en: {
     nav: {
-      work: 'Practice',
+      work: "Founder's Game",
+      practitioners: "Practitioner's Game",
       writings: 'Writings',
       library: 'Library',
       about: 'About',
@@ -37,6 +38,7 @@ export const dict = {
   de: {
     nav: {
       work: 'Praxis',
+      practitioners: "Practitioner's Game",
       writings: 'Texte',
       library: 'Bibliothek',
       about: 'Über mich',

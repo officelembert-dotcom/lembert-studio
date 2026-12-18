@@ -13,6 +13,15 @@ const baseLinks = [
   { href: '/contact',  key: 'contact'  as const },
 ]
 
+// The two games sit side by side. The practitioner work is English only, so
+// the link is left out of the German nav rather than pointing at a page in
+// the wrong language. Add it to baseLinks once /de/the-practitioner-game
+// exists.
+const PRACTITIONER_LINK = {
+  href: '/the-practitioner-game',
+  key: 'practitioners' as const,
+}
+
 function withLocale(href: string, locale: Locale) {
   if (locale === 'en') return href
   return href === '/' ? '/de' : `/de${href}`
@@ -57,6 +66,11 @@ export default function Nav() {
     locale === 'de' ||
     !EN_ONLY_PREFIXES.some((p) => pathname === p || pathname.startsWith(p + '/'))
 
+  const navLinks =
+    locale === 'en'
+      ? [baseLinks[0], PRACTITIONER_LINK, ...baseLinks.slice(1)]
+      : baseLinks
+
   return (
     <header
       className="fixed top-0 left-0 right-0 z-50 transition-all duration-300"
@@ -77,16 +91,25 @@ export default function Nav() {
 
         <div className="flex items-center gap-4 md:gap-9 ml-0">
           <nav aria-label="Main navigation">
-            <ul className="flex items-center gap-4 md:gap-9 list-none m-0 p-0">
-              {baseLinks.map(({ href, key }) => {
+            {/* Six items, two of them long, do not fit one line on a phone.
+                Wrapping made the header taller than the 7rem every page
+                reserves for it, so the nav sat on top of the hero. It stays
+                one line and scrolls instead: the header keeps its height and
+                the two games, first in the order, are the part always in
+                view. */}
+            <ul
+              className="flex flex-nowrap items-center gap-x-4 md:gap-x-7 list-none m-0 p-0 overflow-x-auto"
+              style={{ scrollbarWidth: 'none', msOverflowStyle: 'none' }}
+            >
+              {navLinks.map(({ href, key }) => {
                 const localizedHref = withLocale(href, locale)
                 const isActive =
                   pathname === localizedHref || pathname.startsWith(localizedHref + '/')
                 return (
-                  <li key={href}>
+                  <li key={href} className="shrink-0">
                     <Link
                       href={localizedHref}
-                      className={`font-inter font-medium text-[11px] tracking-nav uppercase transition-all duration-300 hover:-translate-y-px ${
+                      className={`font-inter font-medium text-[11px] tracking-nav uppercase whitespace-nowrap transition-all duration-300 hover:-translate-y-px ${
                         isActive ? 'opacity-100' : 'opacity-40 hover:opacity-70'
                       }`}
                       aria-current={isActive ? 'page' : undefined}
