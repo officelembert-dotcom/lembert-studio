@@ -55,10 +55,10 @@ const content: HubContent = JSON.parse(
 export const metadata = {
   title: "The Practitioner's Game",
   description:
-    'Master your craft. Build your practice. Live well. Business development for coaches, consultants, therapists and other practitioners.',
+    'Master your craft. Serve people. Live well. Business development for coaches, consultants, therapists and other practitioners.',
   openGraph: {
     title: "The Practitioner's Game",
-    description: 'Master your craft. Build your practice. Live well.',
+    description: 'Master your craft. Serve people. Live well.',
   },
 }
 
