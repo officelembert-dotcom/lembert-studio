@@ -2,6 +2,7 @@ import { notFound } from 'next/navigation'
 import Link from 'next/link'
 import { MDXRemote } from 'next-mdx-remote/rsc'
 import { getAllNotes, getNoteBySlug } from '@/lib/notes'
+import { pageAlternates } from '@/lib/seo'
 
 export async function generateStaticParams() {
   const notes = getAllNotes()
@@ -15,7 +16,23 @@ export async function generateMetadata({
 }) {
   const note = getNoteBySlug(params.slug)
   if (!note) return {}
-  return { title: `${note.title} — Lembert Studio` }
+  const excerpt = note.content
+    .replace(/#{1,6}\s/g, '')
+    .replace(/\n/g, ' ')
+    .slice(0, 155)
+    .trim()
+  return {
+    title: `${note.title} — Lembert Studio`,
+    description: excerpt,
+    alternates: pageAlternates(`/notes/${params.slug}`),
+    openGraph: {
+      title: note.title,
+      description: excerpt,
+      type: 'article',
+      publishedTime: note.date,
+      authors: ['Moritz Lembert'],
+    },
+  }
 }
 
 function formatDate(dateStr: string) {

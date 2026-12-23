@@ -3,6 +3,7 @@ import { notFound } from 'next/navigation'
 import Link from 'next/link'
 import { MDXRemote } from 'next-mdx-remote/rsc'
 import { getAllWritings, getWritingBySlug } from '@/lib/writings'
+import { pageAlternates } from '@/lib/seo'
 
 export const dynamicParams = true
 
@@ -16,6 +17,7 @@ export async function generateMetadata({ params }: { params: { slug: string } })
   if (!writing) return {}
   const excerpt = writing.content.replace(/#{1,6}\s/g, '').replace(/\n/g, ' ').slice(0, 155).trim()
   return {
+    alternates: pageAlternates(`/de/writings/${params.slug}`),
     title: `${writing.title} — Moritz Lembert`,
     description: excerpt,
     openGraph: {

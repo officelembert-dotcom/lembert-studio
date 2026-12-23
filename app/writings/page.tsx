@@ -2,8 +2,10 @@ import Image from 'next/image'
 import Link from 'next/link'
 import { getAllWritings } from '@/lib/writings'
 import NewsletterSignup from '@/components/NewsletterSignup'
+import { pageAlternates } from '@/lib/seo'
 
 export const metadata = {
+  alternates: pageAlternates('/writings', '/de/writings'),
   title: 'Writings — Essays on leadership, human nature, and what runs underneath',
   description: 'Essays by Moritz Lembert for founders and owners building a future we want to live in. Leadership, hidden dynamics, and what runs underneath the work.',
   openGraph: {

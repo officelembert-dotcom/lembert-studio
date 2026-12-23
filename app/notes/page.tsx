@@ -1,7 +1,9 @@
 import Link from 'next/link'
 import { getAllNotes } from '@/lib/notes'
+import { pageAlternates } from '@/lib/seo'
 
 export const metadata = {
+  alternates: pageAlternates('/notes', '/de/notes'),
   title: 'Notes — Lembert Studio',
 }
 

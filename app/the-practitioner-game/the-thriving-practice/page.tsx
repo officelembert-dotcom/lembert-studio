@@ -1,6 +1,7 @@
 import fs from 'fs'
 import path from 'path'
 import Link from 'next/link'
+import { pageAlternates } from '@/lib/seo'
 
 interface Phase {
   when: string
@@ -64,6 +65,7 @@ const content: PractitionerContent = JSON.parse(
 )
 
 export const metadata = {
+  alternates: pageAlternates('/the-practitioner-game/the-thriving-practice'),
   title: 'The Thriving Practice',
   description:
     'Twelve weeks with up to twelve coaches and practitioners. Weekly working sessions on your offer, your conversations and your numbers. Starts end of February 2027.',

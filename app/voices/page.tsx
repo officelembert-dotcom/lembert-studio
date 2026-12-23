@@ -2,13 +2,16 @@ import fs from 'fs'
 import path from 'path'
 import { getAllVoices } from '@/lib/voices'
 import VoiceCard from '@/components/VoiceCard'
+import { pageAlternates } from '@/lib/seo'
 
 export const metadata = {
-  title: 'Stimmen von Klienten — Was Unternehmer über die Arbeit sagen',
-  description: 'Erfahrungen von Gründern, Coaches und Führungspersönlichkeiten, die mit Moritz Lembert zusammengearbeitet haben.',
+  alternates: pageAlternates('/voices', '/de/voices'),
+  title: 'Client Voices — What Founders and Practitioners Say',
+  description:
+    'Experiences from founders, business owners, coaches and practitioners who have worked with Moritz Lembert, executive coach and business advisor in Switzerland.',
   openGraph: {
-    title: 'Klientenstimmen — Lembert Studio',
-    description: 'Was Unternehmer und Führungspersönlichkeiten über die Zusammenarbeit sagen.',
+    title: 'Client Voices — Lembert Studio',
+    description: 'What founders, business owners and practitioners say about the work.',
   },
 }
 

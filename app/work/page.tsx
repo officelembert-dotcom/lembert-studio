@@ -1,8 +1,10 @@
 import Image from 'next/image'
 import Link from 'next/link'
 import { getWorkPage } from '@/lib/pages'
+import { pageAlternates } from '@/lib/seo'
 
 export const metadata = {
+  alternates: pageAlternates('/work', '/de/work'),
   title: 'Work with Moritz Lembert — Partnership, Deep Day, Retreats',
   description: 'Ways of working together: a partnership built around the games that truly matter to you, a Deep Day for one decision, and retreats in the Rheintal. For founders and CEOs navigating what matters most.',
   openGraph: {

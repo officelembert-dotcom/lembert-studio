@@ -1,9 +1,11 @@
 import Image from 'next/image'
 import Link from 'next/link'
 import { getOutcomeBasedCoachingPage } from '@/lib/pages'
+import { pageAlternates } from '@/lib/seo'
 
 
 export const metadata = {
+  alternates: pageAlternates('/work/outcome-based-coaching', '/de/work/outcome-based-coaching'),
   title: 'Partnership — Coaching for Founders and CEOs',
   description: 'A partnership built around the games that truly matter to you, with outcomes we agree on before we begin. For founders and CEOs who want change they can measure.',
   openGraph: {

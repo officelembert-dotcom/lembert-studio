@@ -9,7 +9,7 @@ export default function robots(): MetadataRoute.Robots {
         disallow: ['/keystatic/', '/api/keystatic/'],
       },
     ],
-    sitemap: 'https://lembertstudio.com/sitemap.xml',
-    host: 'https://lembertstudio.com',
+    sitemap: 'https://www.lembertstudio.com/sitemap.xml',
+    host: 'https://www.lembertstudio.com',
   }
 }

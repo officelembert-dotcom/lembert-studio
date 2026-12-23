@@ -2,6 +2,7 @@ import { notFound } from 'next/navigation'
 import Link from 'next/link'
 import { MDXRemote } from 'next-mdx-remote/rsc'
 import { getAllNotes, getNoteBySlug } from '@/lib/notes'
+import { absoluteUrl } from '@/lib/seo'
 
 export async function generateStaticParams() {
   return getAllNotes().map((note) => ({ slug: note.slug }))
@@ -14,7 +15,20 @@ export async function generateMetadata({
 }) {
   const note = getNoteBySlug(params.slug)
   if (!note) return {}
-  return { title: `${note.title} — Lembert Studio` }
+  const excerpt = note.content
+    .replace(/#{1,6}\s/g, '')
+    .replace(/\n/g, ' ')
+    .slice(0, 155)
+    .trim()
+  return {
+    title: `${note.title} — Lembert Studio`,
+    description: excerpt,
+    // Notes are written once, in English, and this route only restyles the
+    // date and the back link. The two URLs serve the same words, so this one
+    // points at the English note rather than competing with it. Give this
+    // page its own canonical if notes are ever translated.
+    alternates: { canonical: absoluteUrl(`/notes/${params.slug}`) },
+  }
 }
 
 function formatDate(dateStr: string) {

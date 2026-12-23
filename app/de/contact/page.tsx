@@ -1,5 +1,6 @@
 import { getContactPageDe } from '@/lib/pages'
 import ContactForm from '@/components/ContactForm'
+import { pageAlternates } from '@/lib/seo'
 
 export const metadata = {
   title: 'Kontakt — Erstes Gespräch, kein Honorar',
@@ -8,13 +9,7 @@ export const metadata = {
     title: 'Kontakt — Lembert Studio',
     description: 'Ein erstes Gespräch. Kein Honorar. Im Studio in Widnau oder per Anruf.',
   },
-  alternates: {
-    canonical: 'https://lembertstudio.com/de/contact',
-    languages: {
-      'en-GB': 'https://lembertstudio.com/contact',
-      'de-CH': 'https://lembertstudio.com/de/contact',
-    },
-  },
+  alternates: pageAlternates('/de/contact', '/contact'),
 }
 
 export default function ContactDe() {

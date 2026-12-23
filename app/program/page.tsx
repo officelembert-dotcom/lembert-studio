@@ -1,7 +1,9 @@
 import type { Metadata } from 'next'
 import Image from 'next/image'
+import { pageAlternates } from '@/lib/seo'
 
 export const metadata: Metadata = {
+  alternates: pageAlternates('/program'),
   title: 'Always Have Clients: 6 Weeks Practice Dojo — Lembert Studio',
   description: 'Always Have Clients, the 6 weeks practice dojo: a group programme for coaches, consultants, and therapists who want a system that creates clients continuously.',
   robots: { index: false, follow: false },

@@ -2,6 +2,7 @@ import fs from 'fs'
 import path from 'path'
 import { getAllVoices } from '@/lib/voices'
 import VoiceCard from '@/components/VoiceCard'
+import { pageAlternates } from '@/lib/seo'
 
 export const metadata = {
   title: 'Stimmen von Klienten — Was Unternehmer über die Arbeit sagen',
@@ -10,13 +11,7 @@ export const metadata = {
     title: 'Klientenstimmen — Lembert Studio',
     description: 'Was Unternehmer und Führungspersönlichkeiten über die Zusammenarbeit sagen.',
   },
-  alternates: {
-    canonical: 'https://lembertstudio.com/de/voices',
-    languages: {
-      'en-GB': 'https://lembertstudio.com/voices',
-      'de-CH': 'https://lembertstudio.com/de/voices',
-    },
-  },
+  alternates: pageAlternates('/de/voices', '/voices'),
 }
 
 function photoExists(photoPath: string) {

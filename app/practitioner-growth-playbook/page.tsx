@@ -1,10 +1,12 @@
 import Link from 'next/link'
 import { getPlaybook } from '@/lib/playbook'
 import StartButtons from '@/components/playbook/StartButtons'
+import { pageAlternates } from '@/lib/seo'
 
 const content = getPlaybook()
 
 export const metadata = {
+  alternates: pageAlternates('/practitioner-growth-playbook'),
   title: 'The Practitioner Growth Playbook',
   description:
     'A free interactive workbook for coaches, consultants and independent practitioners. Look at how you create clients, find the most plausible constraint, and design a 14-day experiment.',

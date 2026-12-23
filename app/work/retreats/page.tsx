@@ -1,9 +1,11 @@
 import Image from 'next/image'
 import Link from 'next/link'
 import { getRetreatsPage } from '@/lib/pages'
+import { pageAlternates } from '@/lib/seo'
 
 
 export const metadata = {
+  alternates: pageAlternates('/work/retreats', '/de/work/retreats'),
   title: 'Retreats in the Rheintal — Lembert Studio',
   description: 'Small group retreats in the Alpstein, a few times each year. Away from the desk, in landscape that makes space for thinking differently.',
   openGraph: {

@@ -4,10 +4,10 @@ export default function StructuredData() {
     '@type': 'Person',
     name: 'Moritz Lembert',
     jobTitle: 'Advisor & Executive Coach to Founders & CEOs',
-    url: 'https://lembertstudio.com',
+    url: 'https://www.lembertstudio.com',
     sameAs: [
       'https://www.linkedin.com/in/moritzlembert/',
-      'https://lembertstudio.com',
+      'https://www.lembertstudio.com',
     ],
     address: {
       '@type': 'PostalAddress',
@@ -15,23 +15,34 @@ export default function StructuredData() {
       addressRegion: 'St. Gallen',
       addressCountry: 'CH',
     },
-    areaServed: ['Switzerland', 'Germany', 'Austria'],
+    areaServed: ['Switzerland', 'Liechtenstein', 'Austria', 'Germany'],
     knowsAbout: [
       'Executive Coaching',
-      'Leadership Advisory',
-      'Business Strategy',
+      'Business Coaching for Entrepreneurs',
       'Founder Coaching',
-      'Unternehmensberatung',
-      'Trusted Advisor',
-      'Transition Management',
-      'Impact Entrepreneurship',
-      'Mittelstand Succession',
-      'Climate Founder Coaching',
+      'Leadership Development',
+      'Organizational Development',
+      'Team Development',
+      'Business Coaching for Coaches and Practitioners',
+      'Client Acquisition for Coaches',
+      'Ontological Coaching',
+      'Unternehmercoaching',
+      'Führungskräfteentwicklung',
     ],
     knowsLanguage: ['de', 'en'],
+    hasCredential: {
+      '@type': 'EducationalOccupationalCredential',
+      credentialCategory: 'Professional Certification',
+      name: 'ICF Professional Certified Coach (PCC)',
+      recognizedBy: {
+        '@type': 'Organization',
+        name: 'International Coaching Federation',
+      },
+    },
+    worksFor: { '@type': 'Organization', name: 'Lembert Studio GmbH' },
     description:
-      'Moritz Lembert works with people building a future we want to live in: climate and impact founders, next-generation Mittelstand successors, mission-driven operators. He works with the hidden dynamics and the person doing the leading.',
-    image: 'https://lembertstudio.com/images/portrait.jpeg',
+      'Moritz Lembert works with established business owners and their teams on leadership, strategy and organisational development, and with coaches, consultants and other practitioners on building a thriving practice.',
+    image: 'https://www.lembertstudio.com/images/portrait.jpeg',
     email: 'moritz@lembertstudio.com',
   }
 
@@ -40,10 +51,10 @@ export default function StructuredData() {
     '@type': 'ProfessionalService',
     name: 'Lembert Studio GmbH',
     alternateName: 'Lembert Studio',
-    url: 'https://lembertstudio.com',
-    logo: 'https://lembertstudio.com/images/portrait.jpeg',
+    url: 'https://www.lembertstudio.com',
+    logo: 'https://www.lembertstudio.com/images/portrait.jpeg',
     description:
-      'Games Worth Playing. A thinking partner, advisor and executive coach working with a small circle of founders on the evolution of the founder, the evolution of the company, and the futures they create together.',
+      'Games Worth Playing. Business coaching, leadership and organisational development for established service business owners and their teams, and business coaching for independent practitioners.',
     address: {
       '@type': 'PostalAddress',
       addressLocality: 'Widnau',
@@ -59,19 +70,24 @@ export default function StructuredData() {
     },
     areaServed: [
       { '@type': 'Country', name: 'Switzerland' },
-      { '@type': 'Country', name: 'Germany' },
+      { '@type': 'Country', name: 'Liechtenstein' },
       { '@type': 'Country', name: 'Austria' },
+      { '@type': 'Country', name: 'Germany' },
     ],
     serviceType: [
+      'Business Coaching for Entrepreneurs',
       'Executive Coaching',
-      'Trusted Advisory',
-      'Leadership Coaching',
-      'Founder Coaching',
+      'Leadership Development',
+      'Organizational Development',
+      'Team Coaching and Workshops',
+      'Business Coaching for Coaches and Practitioners',
       'Business Retreats',
     ],
+    knowsLanguage: ['de', 'en'],
     founder: { '@type': 'Person', name: 'Moritz Lembert' },
     sameAs: ['https://www.linkedin.com/in/moritzlembert/'],
-    telephone: null,
+    // No telephone key at all. It used to be `telephone: null`, which
+    // serialises into the JSON-LD as a null value rather than being absent.
     email: 'moritz@lembertstudio.com',
   }
 
@@ -79,9 +95,9 @@ export default function StructuredData() {
     '@context': 'https://schema.org',
     '@type': 'WebSite',
     name: 'Lembert Studio',
-    url: 'https://lembertstudio.com',
+    url: 'https://www.lembertstudio.com',
     description:
-      'Moritz Lembert — Advisor & Executive Coach to Founders & CEOs, St. Gallen region, Switzerland',
+      'Business coaching, leadership and organisational development for established business owners, their teams and independent practitioners. St. Gallen region, Switzerland.',
     inLanguage: ['de-CH', 'en-GB'],
     author: { '@type': 'Person', name: 'Moritz Lembert' },
   }

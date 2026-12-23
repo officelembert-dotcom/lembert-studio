@@ -1,9 +1,11 @@
 import Image from 'next/image'
 import Link from 'next/link'
 import { getDeepDayPage } from '@/lib/pages'
+import { pageAlternates } from '@/lib/seo'
 
 
 export const metadata = {
+  alternates: pageAlternates('/work/deep-day', '/de/work/deep-day'),
   title: 'Deep Day — Lembert Studio',
   description: 'A full day on one decision. See it from the inside and the outside, and leave knowing your move.',
   openGraph: {

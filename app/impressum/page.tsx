@@ -1,4 +1,7 @@
+import { pageAlternates } from '@/lib/seo'
+
 export const metadata = {
+  alternates: pageAlternates('/impressum'),
   title: 'Impressum — Lembert Studio',
   description: 'Rechtliche Angaben, Datenschutz und eingesetzte Dienste.',
   robots: { index: false },

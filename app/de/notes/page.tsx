@@ -1,16 +1,11 @@
 import Link from 'next/link'
 import { getAllNotes } from '@/lib/notes'
+import { pageAlternates } from '@/lib/seo'
 
 export const metadata = {
   title: 'Notizen — Lembert Studio',
   description: 'Kurze Gedanken von Moritz Lembert. Ein Strom, auf Englisch und Deutsch, je nachdem, in welcher Sprache der Gedanke kam.',
-  alternates: {
-    canonical: 'https://lembertstudio.com/de/notes',
-    languages: {
-      'en-GB': 'https://lembertstudio.com/notes',
-      'de-CH': 'https://lembertstudio.com/de/notes',
-    },
-  },
+  alternates: pageAlternates('/de/notes', '/notes'),
 }
 
 function formatDate(dateStr: string) {

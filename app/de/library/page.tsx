@@ -1,5 +1,6 @@
 import Link from 'next/link'
 import { getAllLibraryItems } from '@/lib/library'
+import { pageAlternates } from '@/lib/seo'
 
 export const metadata = {
   title: 'Bibliothek — Workbooks, Guides und Audio',
@@ -8,13 +9,7 @@ export const metadata = {
     title: 'Bibliothek — Lembert Studio',
     description: 'Workbooks, Guides und Audio. Kostenlos zum Herunterladen und Weitergeben.',
   },
-  alternates: {
-    canonical: 'https://lembertstudio.com/de/library',
-    languages: {
-      'en-GB': 'https://lembertstudio.com/library',
-      'de-CH': 'https://lembertstudio.com/de/library',
-    },
-  },
+  alternates: pageAlternates('/de/library', '/library'),
 }
 
 const typeLabels: Record<string, string> = {

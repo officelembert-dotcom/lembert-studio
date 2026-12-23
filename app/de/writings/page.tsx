@@ -2,6 +2,7 @@ import Image from 'next/image'
 import Link from 'next/link'
 import { getAllWritings } from '@/lib/writings'
 import NewsletterSignup from '@/components/NewsletterSignup'
+import { pageAlternates } from '@/lib/seo'
 
 export const metadata = {
   title: 'Texte — Essays über Führung, das Menschsein und das, was darunter läuft',
@@ -10,13 +11,7 @@ export const metadata = {
     title: 'Texte — Lembert Studio',
     description: 'Essays über die Arbeit und das Leben dahinter.',
   },
-  alternates: {
-    canonical: 'https://lembertstudio.com/de/writings',
-    languages: {
-      'en-GB': 'https://lembertstudio.com/writings',
-      'de-CH': 'https://lembertstudio.com/de/writings',
-    },
-  },
+  alternates: pageAlternates('/de/writings', '/writings'),
 }
 
 function formatDate(dateStr: string) {

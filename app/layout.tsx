@@ -19,7 +19,7 @@ const inter = Inter({
   display: 'swap',
 })
 
-const baseUrl = 'https://lembertstudio.com'
+const baseUrl = 'https://www.lembertstudio.com'
 
 export const metadata: Metadata = {
   metadataBase: new URL(baseUrl),

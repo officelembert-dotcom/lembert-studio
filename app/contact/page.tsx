@@ -1,8 +1,10 @@
 import { getContactPage } from '@/lib/pages'
 import ContactForm from '@/components/ContactForm'
+import { pageAlternates } from '@/lib/seo'
 
 
 export const metadata = {
+  alternates: pageAlternates('/contact', '/de/contact'),
   title: 'Contact — Lembert Studio',
   description: 'A first conversation to understand what you\'re navigating, and whether I\'m the right person for it.',
   openGraph: {

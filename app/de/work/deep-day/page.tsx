@@ -1,6 +1,7 @@
 import Image from 'next/image'
 import Link from 'next/link'
 import { getDeepDayPageDe } from '@/lib/pages'
+import { pageAlternates } from '@/lib/seo'
 
 export const metadata = {
   title: 'Deep Day — Ein Tag für eine entscheidende Frage',
@@ -9,13 +10,7 @@ export const metadata = {
     title: 'Deep Day — Lembert Studio',
     description: 'Ein Tag. Eine Frage. Klarheit darüber, was als Nächstes kommt.',
   },
-  alternates: {
-    canonical: 'https://lembertstudio.com/de/work/deep-day',
-    languages: {
-      'en-GB': 'https://lembertstudio.com/work/deep-day',
-      'de-CH': 'https://lembertstudio.com/de/work/deep-day',
-    },
-  },
+  alternates: pageAlternates('/de/work/deep-day', '/work/deep-day'),
 }
 
 export default function DeepDayDe() {

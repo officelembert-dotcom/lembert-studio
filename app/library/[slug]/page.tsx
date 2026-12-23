@@ -3,6 +3,7 @@ import Link from 'next/link'
 import { MDXRemote } from 'next-mdx-remote/rsc'
 import { getAllLibraryItems, getLibraryItemBySlug } from '@/lib/library'
 import AudioPlayer from '@/components/AudioPlayer'
+import { pageAlternates } from '@/lib/seo'
 
 export const dynamicParams = true
 
@@ -20,6 +21,10 @@ export async function generateMetadata({ params }: { params: { slug: string } })
   const item = getLibraryItemBySlug(params.slug, 'en')
   if (!item) return {}
   return {
+    alternates: pageAlternates(
+      `/library/${params.slug}`,
+      getLibraryItemBySlug(params.slug, 'de') ? `/de/library/${params.slug}` : undefined
+    ),
     title: `${item.title} — Library`,
     description: item.description,
     openGraph: { title: item.title, description: item.description },

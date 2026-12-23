@@ -1,7 +1,9 @@
 import Link from 'next/link'
 import { getAllLibraryItems } from '@/lib/library'
+import { pageAlternates } from '@/lib/seo'
 
 export const metadata = {
+  alternates: pageAlternates('/library', '/de/library'),
   title: 'Library — Workbooks, guides, and audio',
   description: 'Free workbooks, guides, and audio from Moritz Lembert. For founders and owners building a future we want to live in. Download, share, and pass on.',
   openGraph: {

@@ -7,6 +7,7 @@ import { getAllNotes } from '@/lib/notes'
 import { dict } from '@/lib/i18n'
 import HeroParallax from '@/components/HeroParallax'
 import NewsletterSignup from '@/components/NewsletterSignup'
+import { pageAlternates } from '@/lib/seo'
 
 const practiceLinks: Record<string, string> = {
   'partnerschaft':                      '/de/work/outcome-based-coaching',
@@ -24,13 +25,7 @@ export const metadata = {
     title: 'Moritz Lembert — Advisor & Executive Coach für Gründer & CEOs',
     description: 'Die Entwicklung des Gründers. Die Entwicklung des Unternehmens.',
   },
-  alternates: {
-    canonical: 'https://lembertstudio.com/de',
-    languages: {
-      'en-GB': 'https://lembertstudio.com',
-      'de-CH': 'https://lembertstudio.com/de',
-    },
-  },
+  alternates: pageAlternates('/de', '/'),
 }
 
 const border = '1px solid rgba(227,217,189,0.12)'

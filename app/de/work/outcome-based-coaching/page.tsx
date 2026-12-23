@@ -1,6 +1,7 @@
 import Image from 'next/image'
 import Link from 'next/link'
 import { getOutcomeBasedCoachingPageDe } from '@/lib/pages'
+import { pageAlternates } from '@/lib/seo'
 
 
 export const metadata = {
@@ -10,13 +11,7 @@ export const metadata = {
     title: 'Partnerschaft — Lembert Studio',
     description: 'Ich bin dein Partner in den Spielen, die dir wirklich wichtig sind.',
   },
-  alternates: {
-    canonical: 'https://lembertstudio.com/de/work/outcome-based-coaching',
-    languages: {
-      'en-GB': 'https://lembertstudio.com/work/outcome-based-coaching',
-      'de-CH': 'https://lembertstudio.com/de/work/outcome-based-coaching',
-    },
-  },
+  alternates: pageAlternates('/de/work/outcome-based-coaching', '/work/outcome-based-coaching'),
 }
 
 export default function OutcomeBasedCoachingDe() {

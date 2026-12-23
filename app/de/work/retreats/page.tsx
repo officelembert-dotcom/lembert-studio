@@ -1,6 +1,7 @@
 import Image from 'next/image'
 import Link from 'next/link'
 import { getRetreatsPageDe } from '@/lib/pages'
+import { pageAlternates } from '@/lib/seo'
 
 export const metadata = {
   title: 'Retreats im Rheintal — Alpstein, Ostschweiz',
@@ -9,13 +10,7 @@ export const metadata = {
     title: 'Retreats im Rheintal — Lembert Studio',
     description: 'Zwischen Alpstein und Bodensee. Kleines Format, tiefe Arbeit.',
   },
-  alternates: {
-    canonical: 'https://lembertstudio.com/de/work/retreats',
-    languages: {
-      'en-GB': 'https://lembertstudio.com/work/retreats',
-      'de-CH': 'https://lembertstudio.com/de/work/retreats',
-    },
-  },
+  alternates: pageAlternates('/de/work/retreats', '/work/retreats'),
 }
 
 export default function RetreatsDe() {

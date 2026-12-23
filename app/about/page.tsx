@@ -1,9 +1,11 @@
 import Image from 'next/image'
 import { getAboutPage } from '@/lib/pages'
 import AboutCredentials from '@/components/AboutCredentials'
+import { pageAlternates } from '@/lib/seo'
 
 
 export const metadata = {
+  alternates: pageAlternates('/about', '/de/about'),
   title: 'About Moritz Lembert — Advisor & Executive Coach to Founders & CEOs',
   description: 'Moritz Lembert works as an advisor and executive coach to founders & CEOs in Switzerland and the DACH region. ICF PCC-certified, with 10+ years as a professional dancer and thousands of hours of meditation practice.',
   openGraph: {

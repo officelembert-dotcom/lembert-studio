@@ -1,9 +1,11 @@
 import Link from 'next/link'
 import { getPlaybook } from '@/lib/playbook'
+import { pageAlternates } from '@/lib/seo'
 
 const content = getPlaybook()
 
 export const metadata = {
+  alternates: pageAlternates('/practitioner-growth-playbook/privacy'),
   title: 'The Practitioner Growth Playbook: your data',
   description:
     'What this workbook stores, what is sent only if you choose to send it, and how to have it deleted.',

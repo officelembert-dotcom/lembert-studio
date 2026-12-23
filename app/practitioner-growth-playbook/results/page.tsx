@@ -1,9 +1,11 @@
 import { getPlaybook } from '@/lib/playbook'
 import ResultsView from '@/components/playbook/ResultsView'
+import { pageAlternates } from '@/lib/seo'
 
 const content = getPlaybook()
 
 export const metadata = {
+  alternates: pageAlternates('/practitioner-growth-playbook/results'),
   title: 'Your growth roadmap',
   description: 'Your Practitioner Growth Playbook result, read from your own browser.',
   robots: { index: false, follow: false },

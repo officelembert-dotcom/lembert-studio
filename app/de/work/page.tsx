@@ -1,6 +1,7 @@
 import Image from 'next/image'
 import Link from 'next/link'
 import { getWorkPageDe } from '@/lib/pages'
+import { pageAlternates } from '@/lib/seo'
 
 export const metadata = {
   title: 'Zusammenarbeit — Partnerschaft, Deep Day, Retreats',
@@ -10,13 +11,7 @@ export const metadata = {
     title: 'Zusammenarbeiten mit Moritz Lembert — Lembert Studio',
     description: 'Partnerschaft, Deep Day und Retreats im Rheintal.',
   },
-  alternates: {
-    canonical: 'https://lembertstudio.com/de/work',
-    languages: {
-      'en-GB': 'https://lembertstudio.com/work',
-      'de-CH': 'https://lembertstudio.com/de/work',
-    },
-  },
+  alternates: pageAlternates('/de/work', '/work'),
 }
 
 const offerSlugs: Record<string, string> = {

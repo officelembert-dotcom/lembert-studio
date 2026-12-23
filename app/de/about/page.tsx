@@ -1,6 +1,7 @@
 import Image from 'next/image'
 import { getAboutPageDe } from '@/lib/pages'
 import AboutCredentials from '@/components/AboutCredentials'
+import { pageAlternates } from '@/lib/seo'
 
 export const metadata = {
   title: 'Über Moritz Lembert — Advisor & Executive Coach für Gründer & CEOs',
@@ -10,13 +11,7 @@ export const metadata = {
     title: 'Moritz Lembert — Advisor & Executive Coach, St. Gallen, Schweiz',
     description: 'Strategie und die Person dahinter — beides gleichzeitig.',
   },
-  alternates: {
-    canonical: 'https://lembertstudio.com/de/about',
-    languages: {
-      'en-GB': 'https://lembertstudio.com/about',
-      'de-CH': 'https://lembertstudio.com/de/about',
-    },
-  },
+  alternates: pageAlternates('/de/about', '/about'),
 }
 
 export default function AboutDe() {

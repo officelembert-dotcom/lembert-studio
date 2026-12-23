@@ -3,7 +3,7 @@ import { getAllWritings } from '@/lib/writings'
 import { getAllNotes } from '@/lib/notes'
 import { getAllLibraryItems } from '@/lib/library'
 
-const base = 'https://lembertstudio.com'
+const base = 'https://www.lembertstudio.com'
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const writingsEn = getAllWritings('en')

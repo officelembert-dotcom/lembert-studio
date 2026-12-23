@@ -1,6 +1,7 @@
 import fs from 'fs'
 import path from 'path'
 import Link from 'next/link'
+import { pageAlternates } from '@/lib/seo'
 
 /**
  * Hub for Game One. The offers and resources live on their own pages and
@@ -53,6 +54,7 @@ const content: HubContent = JSON.parse(
 )
 
 export const metadata = {
+  alternates: pageAlternates('/the-practitioner-game'),
   title: "The Practitioner's Game",
   description:
     'Master your craft. Serve people. Live well. Business development for coaches, consultants, therapists and other practitioners.',
