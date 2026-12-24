@@ -27,10 +27,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.7,
     }))
 
-  const noteUrls = getAllNotes().flatMap((n) => [
-    { url: `${base}/notes/${n.slug}`, lastModified: new Date(), changeFrequency: 'monthly' as const, priority: 0.6 },
-    { url: `${base}/de/notes/${n.slug}`, lastModified: new Date(), changeFrequency: 'monthly' as const, priority: 0.6 },
-  ])
+  // English only. /de/notes/<slug> serves the same English text and
+  // canonicalises to the English URL, so listing it here would ask Google to
+  // index a page that points somewhere else. Add it back if notes are ever
+  // translated.
+  const noteUrls = getAllNotes().map((n) => ({
+    url: `${base}/notes/${n.slug}`,
+    lastModified: new Date(),
+    changeFrequency: 'monthly' as const,
+    priority: 0.6,
+  }))
   const libraryUrlsEn = getAllLibraryItems('en').map((it) => ({
     url: `${base}/library/${it.slug}`, lastModified: new Date(), changeFrequency: 'monthly' as const, priority: 0.7,
   }))

@@ -1,6 +1,7 @@
 import fs from 'fs'
 import path from 'path'
 import matter from 'gray-matter'
+import { frontmatterDate } from '@/lib/seo'
 
 const NOTES_DIR = path.join(process.cwd(), 'content', 'notes')
 
@@ -24,7 +25,7 @@ export function getAllNotes(): NoteMeta[] {
     const { data } = matter(raw)
     return {
       title: data.title as string,
-      date: data.date as string,
+      date: frontmatterDate(data.date),
       slug: data.slug as string ?? filename.replace(/\.mdx$/, ''),
     }
   })
@@ -42,7 +43,7 @@ export function getNoteBySlug(slug: string): Note | null {
 
   return {
     title: data.title as string,
-    date: data.date as string,
+    date: frontmatterDate(data.date),
     slug: data.slug as string ?? slug,
     content,
   }

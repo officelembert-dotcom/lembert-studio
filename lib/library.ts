@@ -1,6 +1,7 @@
 import fs from 'fs'
 import path from 'path'
 import matter from 'gray-matter'
+import { frontmatterDate } from '@/lib/seo'
 
 function libraryDir(locale: 'en' | 'de' = 'en') {
   return path.join(process.cwd(), 'content', locale === 'de' ? 'library-de' : 'library')
@@ -37,7 +38,7 @@ export function getAllLibraryItems(locale: 'en' | 'de' = 'en'): LibraryItemMeta[
       type: (data.type as LibraryItemType) ?? 'guide',
       description: (data.description as string) ?? '',
       file: data.file as string | undefined,
-      date: (data.date as string) ?? '',
+      date: frontmatterDate(data.date),
       order: (data.order as number) ?? 99,
     }
   })
@@ -58,7 +59,7 @@ export function getLibraryItemBySlug(slug: string, locale: 'en' | 'de' = 'en'): 
     type: (data.type as LibraryItemType) ?? 'guide',
     description: (data.description as string) ?? '',
     file: data.file as string | undefined,
-    date: (data.date as string) ?? '',
+    date: frontmatterDate(data.date),
     order: (data.order as number) ?? 99,
     content,
   }

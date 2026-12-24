@@ -1,5 +1,20 @@
 export const BASE_URL = 'https://www.lembertstudio.com'
 
+/**
+ * Frontmatter dates as a plain YYYY-MM-DD string.
+ *
+ * YAML parses an unquoted 2026-12-24 into a Date, so `data.date as string`
+ * compiles but hands a Date to everything downstream. `date + 'T00:00:00'`
+ * then stringifies the whole Date and yields Invalid Date, which is why
+ * articles showed "Invalid Date" and why the sitemap, which filters on a
+ * parseable date, silently dropped every essay, note and library item.
+ */
+export function frontmatterDate(value: unknown): string {
+  if (value instanceof Date) return value.toISOString().slice(0, 10)
+  if (typeof value === 'string') return value.trim()
+  return ''
+}
+
 export function absoluteUrl(path: string) {
   return path === '/' ? BASE_URL : `${BASE_URL}${path}`
 }

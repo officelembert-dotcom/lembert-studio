@@ -1,6 +1,7 @@
 import fs from 'fs'
 import path from 'path'
 import matter from 'gray-matter'
+import { frontmatterDate } from '@/lib/seo'
 
 function writingsDir(locale: 'en' | 'de' = 'en') {
   return path.join(process.cwd(), 'content', locale === 'de' ? 'writings-de' : 'writings')
@@ -29,7 +30,7 @@ export function getAllWritings(locale: 'en' | 'de' = 'en'): WritingMeta[] {
     const slug = (data.slug as string) ?? filename.replace(/\.mdx$/, '')
     return {
       title: data.title as string,
-      date: data.date as string,
+      date: frontmatterDate(data.date),
       slug,
       // support both 'coverImage' (new) and 'image' (old) field names
       coverImage: (data.coverImage as string) || (data.image as string) || undefined,
@@ -48,7 +49,7 @@ export function getWritingBySlug(slug: string, locale: 'en' | 'de' = 'en'): Writ
 
   return {
     title: data.title as string,
-    date: data.date as string,
+    date: frontmatterDate(data.date),
     slug: (data.slug as string) ?? slug,
     coverImage: (data.coverImage as string) || (data.image as string) || undefined,
     content,
