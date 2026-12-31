@@ -37,6 +37,20 @@ const tools = [
     note: 'E-Mail-Adressen werden nur gespeichert, wenn der Newsletter aktiv abonniert wurde. Eine Abmeldung ist jederzeit über jeden Newsletter möglich.',
   },
   {
+    name: 'Meta Platforms Ireland Ltd.',
+    purpose: 'Messung von Werbekampagnen (Meta-Pixel)',
+    location: 'Irland (EU), Datenübermittlung in die USA',
+    url: 'https://www.facebook.com/privacy/policy',
+    note: 'Wird nur geladen, wenn Sie im Banner am Seitenfuss ausdrücklich zugestimmt haben. Erfasst werden Seitenaufrufe und abgeschlossene Workshop-Anmeldungen, um die Wirkung von Werbeanzeigen zu messen. Ohne Zustimmung findet keine Übermittlung statt.',
+  },
+  {
+    name: 'Zoom Communications, Inc.',
+    purpose: 'Durchführung und Anmeldung von Online-Workshops',
+    location: 'USA',
+    url: 'https://www.zoom.com/en/trust/privacy/',
+    note: 'Die Anmeldung zu Workshops läuft direkt über Zoom. Name und E-Mail-Adresse werden dort erfasst und von Zoom zum Versand der Zugangsdaten verwendet.',
+  },
+  {
     name: 'Google Drive (Google LLC)',
     purpose: 'Interne Dokumentenverwaltung und Ablage',
     location: 'USA',
@@ -135,7 +149,7 @@ export default function Impressum() {
         </p>
 
         <p className="font-fraunces font-normal text-birch mb-10" style={{ fontSize: '1rem', lineHeight: 1.75, opacity: 0.8 }}>
-          Diese Website verwendet keine Tracking-Cookies und erstellt keine Benutzerprofile. Die folgende Tabelle listet alle Dienste auf, die im Zusammenhang mit dieser Website und dem Betrieb von Lembert Studio eingesetzt werden.
+          Diese Website setzt von sich aus keine Tracking-Cookies und erstellt keine Benutzerprofile. Für die Messung von Werbekampagnen kommt das Meta-Pixel zum Einsatz, aber ausschliesslich dann, wenn Sie vorher im Banner am Seitenfuss zugestimmt haben. Ohne diese Zustimmung wird es gar nicht erst geladen. Sie können Ihre Entscheidung jederzeit zurücknehmen, indem Sie die Website-Daten in Ihrem Browser löschen. Die folgende Tabelle listet alle Dienste auf, die im Zusammenhang mit dieser Website und dem Betrieb von Lembert Studio eingesetzt werden.
         </p>
 
         <div className="space-y-0">

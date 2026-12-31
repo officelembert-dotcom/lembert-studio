@@ -1,0 +1,74 @@
+{
+  "label": "Free live workshop",
+  "title": "Build a Thriving Practice in 2027",
+  "subtitle": "The Artist and the Business Ninja",
+  "standfirst": "Master your craft. Serve people. Live well.",
+  "standfirstSecond": "Build a coaching practice that allows you to do all three.",
+  "intro": "A free live workshop for experienced coaches and practitioners who want to consistently create clients, deepen their craft and build a business that supports the life they want to live.",
+  "host": "With Moritz Lembert, PCC",
+  "details": [
+    {
+      "label": "Date",
+      "value": "Wednesday 20 January 2027"
+    },
+    {
+      "label": "Time",
+      "value": "18:30 to 20:00 CET"
+    },
+    {
+      "label": "Where",
+      "value": "Live on Zoom"
+    }
+  ],
+  "cta": "Reserve my free spot",
+  "ctaNote": "Free. Ninety minutes. Registration takes less than a minute.",
+  "videoLabel": "A word before you join",
+  "videoCaption": "Moritz on what we will do together, and who this is for.",
+  "exploreLabel": "What we will explore",
+  "explore": [
+    "What it takes to consistently create clients without making marketing your entire life.",
+    "How to identify what is actually limiting the growth of your practice.",
+    "How to approach client creation as a practitioner rather than becoming someone you are not.",
+    "How to create a focused, practical plan for your next ninety days.",
+    "How to develop both the artist and the businessperson in you."
+  ],
+  "exploreNote": "You will leave with something you can use whether or not we ever work together.",
+  "forLabel": "Who this is for",
+  "forIntro": "This workshop is for people who already have experience working with clients. You will get the most from it if you recognise yourself here.",
+  "for": [
+    "You have at least two years of professional practice, or around CHF 25,000 a year in practice revenue.",
+    "You are committed to becoming excellent at your craft.",
+    "You want a practice that sustains you financially.",
+    "You are willing to take action, experiment and hear honest feedback."
+  ],
+  "notForNote": "If you are still in your coaching education, or looking for a quick fix, this is not the right room for you yet. That is not a judgement. The material assumes you already have clients to work with.",
+  "aboutLabel": "Who is running it",
+  "aboutName": "Moritz Lembert",
+  "about": [
+    "I am an ICF Professional Certified Coach and a former professional dancer and bodyworker. I have been building coaching businesses since 2019.",
+    "I have built two businesses to six figures, and I am building another one now. I have worked with more than sixty practitioners on their businesses and helped five of them cross six figures.",
+    "I have also had financial losses, messed up with clients, and had to rebuild. Most of what I will share comes from that side of it."
+  ],
+  "programLabel": "Afterwards",
+  "programTitle": "The Thriving Practice",
+  "programText": "The workshop stands on its own. If you want to go further, I run a twelve-week program for up to twelve practitioners, starting end of February 2027.",
+  "programCta": "Read the invitation",
+  "programHref": "/the-practitioner-game/the-thriving-practice",
+  "privacyNote": "Registration runs through Zoom, so your name and email are handled there. I will send you the joining details and a few emails about the workshop. You can unsubscribe at any time.",
+  "privacyHref": "/impressum",
+  "privacyCta": "Which services I use",
+  "registrationUrl": "https://us02web.zoom.us/meeting/register/JrkbKCGHSbaRIxMRZFkGfw",
+  "videoSrc": "",
+  "videoPoster": "",
+  "registeredLabel": "You are in",
+  "registeredTitle": "See you on 20 January",
+  "registeredBody": [
+    "Zoom has sent your personal joining link to the address you registered with. Check your inbox, and your spam folder if it is not there within a few minutes.",
+    "Put it in your calendar now. The link below adds it in one click."
+  ],
+  "calendarCta": "Add to calendar",
+  "registeredNext": "Between now and then, the playbook below is the best preparation. It takes twenty to thirty minutes and shows you what is actually limiting your practice.",
+  "playbookTitle": "The Practitioner Growth Playbook",
+  "playbookCta": "Open the workbook",
+  "playbookHref": "/practitioner-growth-playbook"
+}

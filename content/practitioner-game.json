@@ -28,8 +28,20 @@
     "Integrity, identity and self-leadership",
     "Building a business that supports a fulfilling life"
   ],
-  "offersLabel": "Current offer",
+  "offersLabel": "Current offers",
   "offers": [
+    {
+      "eyebrow": "Free live workshop · 20 January 2027",
+      "title": "Build a Thriving Practice in 2027",
+      "body": "A ninety-minute live workshop on Zoom. We look at what it takes to create clients consistently, what is actually limiting your practice, and how to develop both the artist and the businessperson in you.",
+      "meta": [
+        "Wednesday 20 January 2027, 18:30 CET",
+        "Ninety minutes, live on Zoom",
+        "Free"
+      ],
+      "cta": "Reserve my free spot",
+      "href": "/the-practitioner-game/workshop"
+    },
     {
       "eyebrow": "Flagship program · Starts February 2027",
       "title": "The Thriving Practice",
@@ -43,11 +55,11 @@
       "href": "/the-practitioner-game/the-thriving-practice"
     }
   ],
-  "resourcesLabel": "Free resource",
+  "resourcesLabel": "Prepare",
   "resources": [
     {
       "title": "The Practitioner Growth Playbook",
-      "body": "An interactive workbook. Twenty to thirty minutes, no account needed. It shows you what is actually limiting your practice, and gives you one experiment to run for fourteen days.",
+      "body": "An interactive workbook, and the best preparation for the workshop. Twenty to thirty minutes, no account needed. It shows you what is actually limiting your practice, and gives you one experiment to run for fourteen days.",
       "cta": "Open the workbook",
       "href": "/practitioner-growth-playbook"
     }

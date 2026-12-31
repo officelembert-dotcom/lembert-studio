@@ -3,6 +3,8 @@ import { Fraunces, Inter } from 'next/font/google'
 import './globals.css'
 import SiteChrome from '@/components/SiteChrome'
 import StructuredData from '@/components/StructuredData'
+import ConsentBanner from '@/components/ConsentBanner'
+import MetaPixel from '@/components/MetaPixel'
 
 const fraunces = Fraunces({
   subsets: ['latin'],
@@ -124,6 +126,10 @@ export default function RootLayout({
       </head>
       <body className="bg-surface text-birch font-inter">
         <SiteChrome>{children}</SiteChrome>
+        {/* The banner asks; the pixel stays out of the document until it is
+            answered with yes. Both are no-ops when no pixel id is set. */}
+        <ConsentBanner />
+        <MetaPixel />
       </body>
     </html>
   )

@@ -94,6 +94,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: 'monthly',
       priority: 0.9,
     },
+    // The workshop landing page. Paid ads point here, and it should rank
+    // organically too. /registered is left out: it is noindex and only
+    // reachable after a real registration.
+    {
+      url: `${base}/the-practitioner-game/workshop`,
+      lastModified: new Date(),
+      changeFrequency: 'weekly',
+      priority: 0.9,
+    },
     {
       url: `${base}/the-practitioner-game/the-thriving-practice`,
       lastModified: new Date(),
