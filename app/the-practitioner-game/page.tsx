@@ -157,6 +157,54 @@ export default function PractitionerGameHub() {
         ))}
       </div>
 
+      {/* ── Offers ────────────────────────────────────────────── */}
+      {/* Directly after the opening, not below the thinking. Someone arriving
+          from an ad or the homepage band is here for the workshop, and should
+          not have to scroll past the whole argument to find it. The free
+          workshop leads; the program sits under it. */}
+      <section style={{ paddingTop: '4rem', maxWidth: '620px' }}>
+        <Label>{content.offersLabel}</Label>
+        <div className="space-y-12">
+          {content.offers.map((o) => (
+            <article key={o.href} style={{ border, padding: '2rem 1.75rem' }}>
+              <p
+                className="font-inter font-medium uppercase tracking-label mb-5"
+                style={{ fontSize: '10px', color: 'var(--amber)' }}
+              >
+                {o.eyebrow}
+              </p>
+              <h2
+                className="font-fraunces font-normal text-birch mb-5"
+                style={{ fontSize: 'clamp(1.5rem, 3.5vw, 2rem)', lineHeight: 1.25 }}
+              >
+                {o.title}
+              </h2>
+              <p
+                className="font-fraunces font-normal text-birch mb-7"
+                style={{ fontSize: '1.0625rem', lineHeight: 1.8, opacity: 0.82 }}
+              >
+                {o.body}
+              </p>
+              <ul className="list-none m-0 p-0 mb-8" role="list">
+                {o.meta.map((m) => (
+                  <li
+                    key={m}
+                    className="font-fraunces font-normal text-birch"
+                    style={{ fontSize: '0.9375rem', lineHeight: 2, opacity: 0.6 }}
+                  >
+                    {m}
+                  </li>
+                ))}
+              </ul>
+              <ArrowLink href={o.href}>{o.cta}</ArrowLink>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      <div style={{ height: '5rem' }} />
+      <Rule />
+
       {/* ── Artist and Business Ninja ─────────────────────────── */}
       <section style={{ paddingTop: '5rem', maxWidth: '620px' }}>
         <Label>{content.distinctionLabel}</Label>
@@ -211,47 +259,6 @@ export default function PractitionerGameHub() {
 
       <div style={{ height: '5rem' }} />
       <Rule />
-
-      {/* ── Offers ────────────────────────────────────────────── */}
-      <section style={{ paddingTop: '4rem', maxWidth: '620px' }}>
-        <Label>{content.offersLabel}</Label>
-        <div className="space-y-12">
-          {content.offers.map((o) => (
-            <article key={o.href} style={{ border, padding: '2rem 1.75rem' }}>
-              <p
-                className="font-inter font-medium uppercase tracking-label mb-5"
-                style={{ fontSize: '10px', color: 'var(--amber)' }}
-              >
-                {o.eyebrow}
-              </p>
-              <h2
-                className="font-fraunces font-normal text-birch mb-5"
-                style={{ fontSize: 'clamp(1.5rem, 3.5vw, 2rem)', lineHeight: 1.25 }}
-              >
-                {o.title}
-              </h2>
-              <p
-                className="font-fraunces font-normal text-birch mb-7"
-                style={{ fontSize: '1.0625rem', lineHeight: 1.8, opacity: 0.82 }}
-              >
-                {o.body}
-              </p>
-              <ul className="list-none m-0 p-0 mb-8" role="list">
-                {o.meta.map((m) => (
-                  <li
-                    key={m}
-                    className="font-fraunces font-normal text-birch"
-                    style={{ fontSize: '0.9375rem', lineHeight: 2, opacity: 0.6 }}
-                  >
-                    {m}
-                  </li>
-                ))}
-              </ul>
-              <ArrowLink href={o.href}>{o.cta}</ArrowLink>
-            </article>
-          ))}
-        </div>
-      </section>
 
       {/* ── Resources ─────────────────────────────────────────── */}
       <section style={{ paddingTop: '4.5rem', maxWidth: '620px' }}>
