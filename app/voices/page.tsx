@@ -68,6 +68,7 @@ export default function Voices() {
             photo={voice.photo}
             quote={voice.quote}
             hasPhoto={!!voice.photo && photoExists(voice.photo)}
+            anchorId={voice.slug}
           />
         ))}
       </div>

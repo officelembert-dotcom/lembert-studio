@@ -1,7 +1,7 @@
 'use client'
 
 import Image from 'next/image'
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import fs from 'fs'
 import path from 'path'
 import { dict, type Locale } from '@/lib/i18n'
@@ -13,18 +13,45 @@ interface Props {
   quote: string
   hasPhoto: boolean
   locale?: Locale
+  /** Anchor target, so a pull quote elsewhere can link to the full testimonial. */
+  anchorId?: string
 }
 
 const PREVIEW_LENGTH = 140
 
-export default function VoiceCard({ name, title, photo, quote, hasPhoto, locale = 'en' }: Props) {
+export default function VoiceCard({
+  name,
+  title,
+  photo,
+  quote,
+  hasPhoto,
+  locale = 'en',
+  anchorId,
+}: Props) {
   const t = dict[locale]
   const [expanded, setExpanded] = useState(false)
   const isLong = quote.length > PREVIEW_LENGTH
   const preview = isLong ? quote.slice(0, PREVIEW_LENGTH).trimEnd() + '…' : quote
 
+  // Arriving from a pull quote elsewhere, the reader asked for this person's
+  // words. Landing on a 140-character preview with a button would be a worse
+  // answer than the link promised, so open it.
+  useEffect(() => {
+    if (!anchorId) return
+    const openIfMine = () => {
+      if (window.location.hash === `#${anchorId}`) setExpanded(true)
+    }
+    openIfMine()
+    window.addEventListener('hashchange', openIfMine)
+    return () => window.removeEventListener('hashchange', openIfMine)
+  }, [anchorId])
+
   return (
-    <div className="flex flex-col">
+    <div
+      className="flex flex-col"
+      id={anchorId}
+      style={anchorId ? { scrollMarginTop: '7rem' } : undefined}
+    >
 
       {/* Square photo — capped at 180px on mobile, full width on desktop */}
       <div

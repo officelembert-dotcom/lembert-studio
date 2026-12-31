@@ -70,5 +70,27 @@
   "registeredNext": "Between now and then, the playbook below is the best preparation. It takes twenty to thirty minutes and shows you what is actually limiting your practice.",
   "playbookTitle": "The Practitioner Growth Playbook",
   "playbookCta": "Open the workbook",
-  "playbookHref": "/practitioner-growth-playbook"
+  "playbookHref": "/practitioner-growth-playbook",
+  "voices": [
+    {
+      "quote": "He showed me, clearly and without judgement, the places where I was slipping into people pleasing, and how quietly that was costing me in my business. My client base changed, my fees changed, and having his support and guidance through that made all the difference.",
+      "name": "Beshlie Donaldson",
+      "title": "Leadership Coach",
+      "href": "/voices#beshlie-donaldson"
+    },
+    {
+      "quote": "When we started, my business was stuck. I thought maybe I didn't like my job anymore, and I was almost giving up. Moritz helped me realign with what's important to me and double my clients and revenue. It's an investment that came back and was really worth doing.",
+      "name": "Alice Shido",
+      "title": "Founder, Panta Rhei Studio",
+      "href": "/voices#alice-shido"
+    },
+    {
+      "quote": "In 4 months, with Moritz's help, I achieved most goals I had planned for a full year. There are very few people in my life with a level of commitment to continuous growth that this man has.",
+      "name": "Felipe Bernardo",
+      "title": "Leadership Coach & Founder, Servify Studios",
+      "href": "/voices#felipe-bernardo"
+    }
+  ],
+  "voicesCta": "Read what others have said",
+  "voicesHref": "/voices"
 }
