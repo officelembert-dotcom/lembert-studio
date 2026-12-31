@@ -3,7 +3,7 @@ import path from 'path'
 import Link from 'next/link'
 import Image from 'next/image'
 import { pageAlternates } from '@/lib/seo'
-import { InkSweep, ArtistAndNinja, ThreeThatHold } from '@/components/InkMotifs'
+import { ArtistAndNinja, ThreeThatHold } from '@/components/InkMotifs'
 import WorkshopCta from './WorkshopCta'
 
 interface Detail {
@@ -210,24 +210,6 @@ export default function Workshop() {
           label={content.cta}
           note={content.ctaNote}
         />
-      </div>
-
-      {/* The brushstroke as a band, the way the banner carries it. Decorative
-          only, and it reads the same on a phone as on a desktop. */}
-      <div
-        aria-hidden="true"
-        className="pointer-events-none select-none"
-        style={{
-          marginTop: '4.5rem',
-          height: 'clamp(90px, 16vw, 170px)',
-          opacity: 0.8,
-          maskImage:
-            'linear-gradient(to right, transparent 0%, black 18%, black 82%, transparent 100%)',
-          WebkitMaskImage:
-            'linear-gradient(to right, transparent 0%, black 18%, black 82%, transparent 100%)',
-        }}
-      >
-        <InkSweep className="h-full w-full" opacity={0.55} />
       </div>
 
       {/* ── Video ─────────────────────────────────────────────── */}
