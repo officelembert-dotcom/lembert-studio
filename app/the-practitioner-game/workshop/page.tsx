@@ -3,6 +3,7 @@ import path from 'path'
 import Link from 'next/link'
 import Image from 'next/image'
 import { pageAlternates } from '@/lib/seo'
+import { InkSweep, ArtistAndNinja, ThreeThatHold } from '@/components/InkMotifs'
 import WorkshopCta from './WorkshopCta'
 
 interface Detail {
@@ -118,7 +119,7 @@ function EventSchema() {
 
 export default function Workshop() {
   return (
-    <div className="page-enter mx-auto max-w-page px-6 md:px-10">
+    <div className="page-enter relative mx-auto max-w-page px-6 md:px-10">
       <EventSchema />
       <div style={{ height: '7rem' }} />
 
@@ -149,7 +150,7 @@ export default function Workshop() {
         {content.subtitle}
       </p>
 
-      <div className="mt-10 space-y-2" style={{ maxWidth: '620px' }}>
+      <div className="relative mt-10 space-y-2" style={{ maxWidth: '620px', zIndex: 1 }}>
         <p
           className="font-fraunces font-normal text-birch m-0"
           style={{ fontSize: 'clamp(1.125rem, 3vw, 1.375rem)', lineHeight: 1.5 }}
@@ -175,7 +176,7 @@ export default function Workshop() {
       {/* Wider than the reading column: at 620px "Wednesday 20 January 2027"
           breaks after the weekday, which reads as two separate facts. */}
       <dl
-        className="grid gap-y-6 gap-x-8 sm:grid-cols-3 m-0 mt-11"
+        className="grid gap-y-6 gap-x-8 m-0 mt-11 sm:[grid-template-columns:1.35fr_1fr_1fr]"
         style={{ maxWidth: '800px' }}
       >
         {content.details.map((d) => (
@@ -211,6 +212,24 @@ export default function Workshop() {
         />
       </div>
 
+      {/* The brushstroke as a band, the way the banner carries it. Decorative
+          only, and it reads the same on a phone as on a desktop. */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none select-none"
+        style={{
+          marginTop: '4.5rem',
+          height: 'clamp(90px, 16vw, 170px)',
+          opacity: 0.8,
+          maskImage:
+            'linear-gradient(to right, transparent 0%, black 18%, black 82%, transparent 100%)',
+          WebkitMaskImage:
+            'linear-gradient(to right, transparent 0%, black 18%, black 82%, transparent 100%)',
+        }}
+      >
+        <InkSweep className="h-full w-full" opacity={0.55} />
+      </div>
+
       {/* ── Video ─────────────────────────────────────────────── */}
       {/* Hidden until a source exists, so the page never shows an empty well. */}
       {content.videoSrc && (
@@ -235,6 +254,26 @@ export default function Workshop() {
           </p>
         </section>
       )}
+
+      <div style={{ height: '5rem' }} />
+      <Rule />
+
+      {/* ── The three that have to hold ───────────────────────── */}
+      {/* The hero states the three in words. Here they are as a shape, so the
+          claim lands before the list of what we will do about it. */}
+      <section style={{ paddingTop: '4rem', maxWidth: '620px' }}>
+        <Label>Why this is hard</Label>
+        <p
+          className="font-fraunces font-normal text-birch mb-10"
+          style={{ fontSize: '1.0625rem', lineHeight: 1.85, opacity: 0.85 }}
+        >
+          Most practitioners can hold two of these at a time. The craft and the
+          service, and no money. The money and the craft, and no life. Holding all
+          three at once is the actual problem, and it is a question of structure,
+          not of effort.
+        </p>
+        <ThreeThatHold className="w-full" />
+      </section>
 
       <div style={{ height: '5rem' }} />
       <Rule />
@@ -268,6 +307,26 @@ export default function Workshop() {
         >
           {content.exploreNote}
         </p>
+      </section>
+
+      <div style={{ height: '5rem' }} />
+      <Rule />
+
+      {/* ── The two halves ────────────────────────────────────── */}
+      {/* The workshop's subtitle, made visible. The brand already carries both
+          halves: the loaded brushstroke and the ruled lines beside it. */}
+      <section style={{ paddingTop: '4rem', maxWidth: '620px' }}>
+        <Label>{content.subtitle}</Label>
+        <p
+          className="font-fraunces font-normal text-birch mb-10"
+          style={{ fontSize: '1.0625rem', lineHeight: 1.85, opacity: 0.85 }}
+        >
+          You have spent years on the craft. Almost nobody spends those years on
+          the part that lets the craft reach anyone. The Artist makes the work
+          worth having. The Business Ninja makes sure it is found, priced and
+          paid for. A practice needs both, and the second one is learnable.
+        </p>
+        <ArtistAndNinja className="w-full" />
       </section>
 
       <div style={{ height: '5rem' }} />
