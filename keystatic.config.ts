@@ -20,7 +20,7 @@ export default config({
       'Deutsch — Seiten': ['homePageDe', 'gamesPageDe', 'aboutPageDe', 'workPageDe', 'contactPageDe'],
       'Deutsch — Inhalte': ['writingsDe', 'voicesDe', 'workDetailPagesDe', 'libraryDe'],
       'Notes (one stream, EN + DE)': ['notes'],
-      'Unlisted pages': ['practitionerGamePage', 'apePage'],
+      'Unlisted pages': ['practitionerGamePage', 'workshopPage', 'apePage'],
     },
   },
 
@@ -383,6 +383,118 @@ export default config({
   },
 
   singletons: {
+
+    /**
+     * The workshop runs monthly once it works, so the date, the copy and the
+     * Zoom link have to be editable without a deploy.
+     *
+     * Every key in content/workshop.json must appear here. Keystatic writes
+     * back only what the schema knows about, so a key left out is deleted the
+     * first time this page is saved.
+     *
+     * The route stays /the-practitioner-game/workshop whatever is in these
+     * fields. The ads, the pixel history and anything already shared point
+     * there, so the next workshop replaces this content rather than getting
+     * an address of its own.
+     */
+    workshopPage: singleton({
+      label: 'Workshop (unlisted)',
+      path: 'content/workshop',
+      format: { data: 'json' },
+      schema: {
+        label: fields.text({ label: 'Eyebrow above the title' }),
+        title: fields.text({ label: 'Title', validation: { isRequired: true } }),
+        subtitle: fields.text({ label: 'Subtitle (italic)' }),
+        standfirst: fields.text({ label: 'Standfirst, first line' }),
+        standfirstSecond: fields.text({ label: 'Standfirst, second line' }),
+        intro: fields.text({ label: 'Intro paragraph', multiline: true }),
+        host: fields.text({ label: 'Host line' }),
+        details: fields.array(
+          fields.object({
+            label: fields.text({ label: 'Label' }),
+            value: fields.text({ label: 'Value' }),
+          }),
+          {
+            label: 'Date, time and place',
+            description: 'Change these for each workshop',
+            itemLabel: (props) => `${props.fields.label.value}: ${props.fields.value.value}`,
+          }
+        ),
+        registrationUrl: fields.text({
+          label: 'Zoom registration link',
+          description: 'Every button on the page points here. Replace it for each workshop.',
+        }),
+        cta: fields.text({ label: 'Button text' }),
+        ctaNote: fields.text({ label: 'Note under the button', multiline: true }),
+        videoLabel: fields.text({ label: 'Video section label' }),
+        videoCaption: fields.text({ label: 'Video caption', multiline: true }),
+        videoSrc: fields.text({
+          label: 'Video file URL',
+          description: 'Clear this and the whole video section disappears',
+          validation: { isRequired: false },
+        }),
+        videoPoster: fields.text({ label: 'Video poster image', validation: { isRequired: false } }),
+        exploreLabel: fields.text({ label: 'What we will explore — label' }),
+        explore: fields.array(fields.text({ label: 'Item', multiline: true }), {
+          label: 'What we will explore',
+          itemLabel: (props) => props.value.slice(0, 60) + '…',
+        }),
+        exploreNote: fields.text({ label: 'Note under the list', multiline: true }),
+        forLabel: fields.text({ label: 'Who this is for — label' }),
+        forIntro: fields.text({ label: 'Who this is for — intro', multiline: true }),
+        for: fields.array(fields.text({ label: 'Criterion', multiline: true }), {
+          label: 'Who this is for',
+          itemLabel: (props) => props.value.slice(0, 60) + '…',
+        }),
+        notForNote: fields.text({ label: 'Who this is not for', multiline: true }),
+        voices: fields.array(
+          fields.object({
+            quote: fields.text({ label: 'Quote', multiline: true }),
+            name: fields.text({ label: 'Name' }),
+            title: fields.text({ label: 'Role', validation: { isRequired: false } }),
+            href: fields.text({
+              label: 'Link to the full testimonial',
+              description: 'For example /voices#felipe-bernardo. Leave blank for no link.',
+              validation: { isRequired: false },
+            }),
+          }),
+          {
+            label: 'Pull quotes',
+            description: 'Three are placed through the page, in this order',
+            itemLabel: (props) => props.fields.name.value,
+          }
+        ),
+        voicesCta: fields.text({ label: 'Link text to all voices' }),
+        voicesHref: fields.text({ label: 'Link target for all voices' }),
+        aboutLabel: fields.text({ label: 'About — label' }),
+        aboutName: fields.text({ label: 'About — name' }),
+        about: fields.array(fields.text({ label: 'Paragraph', multiline: true }), {
+          label: 'About Moritz',
+          itemLabel: (props) => props.value.slice(0, 60) + '…',
+        }),
+        privacyNote: fields.text({ label: 'Privacy note', multiline: true }),
+        privacyCta: fields.text({ label: 'Privacy link text' }),
+        privacyHref: fields.text({ label: 'Privacy link target' }),
+        programLabel: fields.text({ label: 'Program section label' }),
+        programTitle: fields.text({ label: 'Program title' }),
+        programText: fields.text({ label: 'Program text', multiline: true }),
+        programCta: fields.text({ label: 'Program link text' }),
+        programHref: fields.text({ label: 'Program link target' }),
+
+        // The page someone reaches after registering.
+        registeredLabel: fields.text({ label: 'After registering — label' }),
+        registeredTitle: fields.text({ label: 'After registering — title' }),
+        registeredBody: fields.array(fields.text({ label: 'Paragraph', multiline: true }), {
+          label: 'After registering — body',
+          itemLabel: (props) => props.value.slice(0, 60) + '…',
+        }),
+        calendarCta: fields.text({ label: 'Add to calendar button' }),
+        registeredNext: fields.text({ label: 'What to do next', multiline: true }),
+        playbookTitle: fields.text({ label: 'Playbook title' }),
+        playbookCta: fields.text({ label: 'Playbook link text' }),
+        playbookHref: fields.text({ label: 'Playbook link target' }),
+      },
+    }),
 
     practitionerGamePage: singleton({
       label: 'The Practitioner Game (unlisted)',

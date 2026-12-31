@@ -112,7 +112,8 @@ function ArrowLink({ href, children }: { href: string; children: React.ReactNode
 export default function PractitionerGameHub() {
   return (
     <div className="page-enter mx-auto max-w-page px-6 md:px-10">
-      <div style={{ height: '7rem' }} />
+      {/* No top spacer: SectionNav above supplies the room the fixed
+          header needs on this route. */}
 
       {/* ── Hero ──────────────────────────────────────────────── */}
       <p
